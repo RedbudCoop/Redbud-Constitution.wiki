@@ -1,0 +1,42 @@
+# House Provisions
+
+## Room Selection
+Every time a spot in a room opens, the spot is given to the Crammie with the most points who desires it. No one can occupy more than one room – if more than one person ties in points and they want the same spot or spots, a random lottery takes place to rank them, and they choose their spots in order. Generally, if spots open later, the same order is used to offer it to them until the list gets lost (a new list is made the following semester when there is a new round of room selections).
+
+As long as a Crammie does their HIP for the semester (assuming they're not exempt because of officer status), they are given squatter's rights.<sup>1</sup>
+
+There are currently 19 singles and 7 doubles in the house. The apartment counts as a double, with its adjoining room, a double. 
+
+The need may arise to change the room location of members based on needs of the house (usually to rearrange to        give space to prospective members needed to fill the house, after the room selection and even moving in has been     done). The potential room changes will first be based on house points and subsequently decided by drawing out of a    hat.
+
+## Meals
+See Meal Plan section of the house rules.
+
+## Room Furniture
+The house supplies a desk, a mattress, and a bed-frame. Painting the nice wooden doors is not allowed, and is against fire codes.
+
+## Parking
+House members have first pick for parking lot spaces in front of the house. However, since they are ultimately owned      by Cornell, they can be sold to other people if they are not filled.<sup>2</sup>
+
+## Laundry
+Use of the washing machine and dryer is included in housing charges and detergent is PC. People not living in the house must pay $15 dollars a semester for use of the laundry facilities.
+
+## TV/Projector
+The TV has basic cable service. Procedure for who has the say about which program to watch is that the first person there can dictate what show to watch, at least for the duration of the program. People may reserve any time they wish to watch a program or use the projector in the future. The TV/projector must remain in public rooms.<sup>3</sup>
+
+## Computer
+The house has a PC computer. Crammies may reserve up to seven hours per week of computer time. If someone wants to use the computer but does not have reserve time, and someone is on but it's not reserved, a one-hour waiting list may be initiated. The house provides toner and printer paper.<sup>4</sup>
+
+## Storage
+The Cramm has space for storage in the attic as well as some closets. Belongings must be labeled with names and dates. Crammies that move out have two summers to clear out their stuff. Two letters will be sent to the people reminding them during the second summer (provided we have their contact info), and then the stuff will be PC-ed, taken to Salvation Army, or trashed. A person who has already moved out, but who wishes to come back and store items, should ask permission from the present membership. Only past, future, summer, and current Crammies can store their belongings in the house.<sup>5</sup>
+
+## Living Room
+A visitor planning to sleep in the living room overnight should seek house permission at a meeting or at dinner. Old Crammies coming to visit should be informed<sup>6</sup> of this policy, but not kicked out.
+
+### Footnotes
+* [1] They can stay in their room for the following semester
+* [2] Passed 03/2006
+* [3] Citation needed
+* [4] Passed 10/2016
+* [5] Passed 05/2004
+* [6] Passed 12/06/2011
