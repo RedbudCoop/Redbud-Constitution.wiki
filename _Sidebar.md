@@ -21,3 +21,20 @@
 * Living Room
 
 **[IV. Meal Plan](https://github.com/Von-Cramm/VC-Constitution/wiki/IV.-Meal-Plan)**
+
+**[V. Responsibilities of Members](https://github.com/Von-Cramm/VC-Constitution/wiki/V.-Responsibilities-of-Members)**
+* Meal Plan
+* House Jobs
+* HIPs
+* Rooms and Keys
+* House Cleanup
+* Kitchen Sanitation and Etiquette
+* Late Night
+* Payment
+* Banquet
+* Social Gatherings
+* House Meetings
+* Points
+* Guestages
+* Infractions of Responsibilities
+* Exceptions
