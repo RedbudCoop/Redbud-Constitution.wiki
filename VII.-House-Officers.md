@@ -1,0 +1,150 @@
+# House Officers<sup>1</sup>
+
+The following section contains an explicit enumeration of Von Cramm officer obligations, with the intent to present a succinct description of responsibilities to aid new officers and, more importantly, to clear up any misunderstandings that may arise among officers as to who does what. This listing is not meant to be a substitute for a good officer handbook.
+
+## House Officer Review<sup>2</sup>
+Any current member can call a vote of confidence at any house meeting to review performance of a House Officer.           If the vote passes under the ‘special’ vote procedure, each responsibility listed in the house rules are voted on in a line item format for non-satisfactory completion and must be passed by ‘special’ vote. House Officer monetary compensation shall be reduced proportionately to unsatisfactory completed tasks.
+
+In vote of confidence, all house members must consider the following:
+* There is a learning curve associated with any new job.
+* House Officers are responsible for knowing the details of their position.
+* Ultimately, individual house members are responsible for completing chores, HIPs, etc.
+
+## Rules Governing House Officers
+All correspondence with the University in either direction should be placed on permanent public file. All correspondence to the University should be viewed by all House Officers and placed on public file before being sent. This does not include such things as work orders.
+
+## Fun Team
+
+The fun team is a group of 2 house members, elected by the house at the beginning of each semester. 
+
+They are expected to organize at least one large social event every two weeks and/ or two small events each week depending on the time committed to each event; refer to the Fun Team Manual for information previous events.<sup>3</sup>
+
+In return they are exempt from HIP and chores for the semester.  In the event that Fun Team does not fulfill their responsibilities, they will be expected to complete a HIP, or experience the consequences of a normal      house member who does not complete a HIP.  Fun Team is also required to deliver a brief (5-10 minutes including discussion) status report at the weekly officer meeting.<sup>4</sup>
+
+## President
+The President is the leader of the house, and determines the direction that Von Cramm heads during his/her term. This includes, but is not limited to:
+1. Chairing House Meetings: The President is responsible for planning, announcing, and running the meetings. They also must plan officer meetings and coordinate officer activities. The President serves as the "glue" which bonds the officers together.
+2. New Members: The President oversees the Crammies running Mosey and their operations, and this relationship should involve healthy collaboration. The President is ultimately responsible for seeing that the house has a full contingency of resident members.
+3. Contracts and House Rules: The President is responsible for handing out contracts to new and current members, for collecting the contracts, and maintaining a file of signed contracts. The President is also responsible for distributing a copy of the House Rules to all residents and those on external meal plan, and to collect and maintain a file of House Rule Affirmation pages from those people. The President should also make the House Rules available to potential new residents for review.
+4. Liaison: The President serves as the representative of Von Cramm in all dealings with Cornell University (excluding financial matters and House Manager Activities), the police, and extramural groups such as an Inter-Cooperative Union (ICU). The president is always defined as a member of the Von Cramm Board of Directors and is the organic link between the house and its board.
+5. Secret Baron: The President is encouraged for overseeing Secret Baron, which is a gift exchange between the house members. This includes signing up interested members, and assigning Secret Barons among them, in time to run the event the last week of classes.
+6. Special Events: The President is responsible for overseeing the special events of the house such as community service projects, ICC activities, and other special house activities. This excludes the house social, which the Fun Team runs. The VC President is responsible for coordinating biannual co-operative events.<sup>5</sup>  The VC President is responsible for organizing a mandatory Consent-Ed workshop at the beginning of the semester.<sup>6</sup> 
+7. Cooking: The President may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the president, the secretary and the house managers should take turns each week to fill out that open spot. House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own assigned days. The President is responsible for house administration and representation.<sup>7</sup>
+
+See the Bylaws of Von Cramm, Inc for a more complete description of these duties.
+
+Note: The President is the individual ultimately responsible for the activities of the house as a whole. At times, the     police demand that a person step forward to take responsibility for any loud gatherings (and risk arrest if the problem    isn’t solved).<sup>8</sup> This is the President's responsibility.
+
+The compensation for the office of President: no house job, no cooking, fall HIP, 1/4 off rent of a single room<sup>9</sup>. The President is elected for a semester.
+
+## House Managers
+The role of House Managers (HMs) is to ensure that Von Cramm Hall is maintained as a clean, well-running facility. This includes, but is not limited to, responsibility for:
+1. House Cleanup: The HMs must plan and direct a daylong cleaning of the entire house (excluding members' rooms), involving all members, at the beginning of each semester. HMs must buy sufficient cleaning supplies for this event.
+2. House Jobs: The HMs are responsible for ensuring that every non-officer member of the House has a house         job and that those jobs are accomplished weekly, and nag slackers to get them done ASAP. They also have the right to post a list of "bad Crammies" (i.e. those who didn't do their house job).
+3. House Improvement Projects (HIPs): The HMs are responsible for ensuring that each non-officer member has an HM-approved HIP for the semester. Each member is responsible for purchasing the necessary supplies, initiating the HIP, and providing the Treasurer with receipts. HMs are responsible for providing the Treasurer with a list of those people who did not do the HIP, so that $50 can be subtracted from their deposit, as dictated in the House Rules.
+4. Repairs and Maintenance: HMs are responsible for all repair and maintenance of the House. Jobs that they are unable to accomplish themselves must be done by the University or by private contractors, but the responsibility for seeing that they are accomplished resides with the HMs.
+5. Key Control: HMs must ensure that the house key inventory is sufficient and maintained in a secure manner. They are responsible for ensuring that every member has a room key, and that those keys are returned when the member ceases to be a resident of Von Cramm. They are the only persons with authority to handle master keys unless in extenuating circumstances.
+6. Room Assignments: HMs are responsible for ensuring that room assignments are administered in accordance with the House Rules, and that any check-in or check-out procedures are followed.
+7. House Points: HMs keep accurate records of all members' house points.
+8. Deposit charges: HMs keep accurate records of all charges against a person’s deposit, such as damages, failure to complete HIPs, or fines. They are responsible for transmitting this information to the Treasurer at the end of the semester.
+9. House Supplies: HMs must purchase all house supplies not associated with the meal plan.<sup>9</sup> This includes, but       is not limited to:
+* Toilet paper, trash bags, light bulbs
+* Beast soap, hand soap, sponges, scrubbers, cleaning solutions
+* Tools, darts, ping-pong balls, pool cues
+* all supplies necessary for accomplishing the above   responsibilities
+10. Lockdown: HMs are responsible for ensuring that the house is shut down and secure every evening. This includes closing and locking all doors and locking all ground accessible windows. Lights must be turned off also.
+11. Parking Permits: HMs are responsible for distributing parking permit forms to members with cars, collecting the forms, and turning them into Campus Life. Billing is done through the Treasurer.
+12. Cooking: House Managers may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the president, the secretary and the house managers should take   turns each week to fill out that open spot. House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a     position in case someone misses his/her cooking group. All cooking groups are responsible for their own    assigned days.<sup>10</sup>
+
+See the Bylaws of Von Cramm, Inc and the House Manager's’ Handbook by Matt Patrick for a more complete description of these duties.
+
+Note: HMs are not responsible for keeping track of contracts in any way. They are not responsible for the small appliances related to meal plan, including but not limited to, the coffee maker, toaster, and blender (this is a Steward responsibility). The compensation for the two House Managers is no house job, no cooking, no HIP, and 1/2 off rent of a single room<sup>11</sup>. House Managers are elected for a year.<sup>12</sup>
+
+## Stewards
+The Stewards are responsible for filling Crammies' stomachs. This includes, but is not limited to:
+1. The Meal Plan: Stewards are responsible for planning well-balanced, nutritious dinners six days a week, which always include a vegetarian option and are sensitive to members' special dietary needs.
+2. Banquet: Stewards are completely responsible for organizing the entire banquet excluding contacting alumni (Secretary obligation).
+3. Thanksgiving: Stewards are responsible for planning the Thanksgiving Feast, which usually takes place the last Sunday before Thanksgiving.
+4. Kitchen Cleanliness: Stewards must ensure that the kitchen is kept sanitary at all times. There is some degree of overlap with the HMs as to this responsibility, as house jobs may include fridge, oven, and general kitchen. HMs are responsible for making sure these jobs are done well, but the Stewards are ultimately responsible for taking the extra steps (perhaps an informal cleanup or buying extra supplies for particularly bad messes) to      keep the kitchen clean.
+5. Cooking Jobs: Stewards post a sign-up, and oversee house members fulfilling their contractual cooking obligations. Cooking groups are responsible for ensuring that late night duties are completed.
+6. Storeroom: Stewards are responsible for stocking and restocking the storeroom, and maintaining organization and sanitation.
+7. Stewards' Survey: Stewards are responsible for distributing a survey of food preferences and allergies at the beginning of each semester and being responsive to members' suggestions.
+8. Kitchen Supplies: Stewards are responsible for buying all non-food supplies that are necessary for the meal plan, including but not limited to: silverware, pots and pans, Tupperware, saran wrap, aluminum foil, straw for the compost, masking tape and markers for labeling late night meals, and the dry erase board on the kitchen door.
+9. Kitchen Small Appliances: As they are directly related to food preparation, the Stewards are responsible for purchasing all small appliances for the kitchen, including but not limited to: the toaster oven, coffee makers, blender. More expensive items (such as a new fridge, new Beast, or kitchen shelving) should be dealt with by the Stewards, House Managers, and Treasurers together.
+10. Stewards are responsible for finding as many local sources of food as possible. This includes buying local meat and purchasing CSA shares from farms in the region. They are responsible for purchasing and collecting this food.
+
+See the Bylaws of Von Cramm, Inc for a more complete description of these duties. The compensation for the two stewards includes no house job, no cooking, no HIP, and 3/4 off rent for a single room<sup>13</sup>. Stewards are elected for a year.<sup>14</sup>
+
+## Treasurer
+Neither Von Cramm Cooperative, Inc. nor Von Cramm Hall can operate without sufficient funds. Making sure those funds are available and are used wisely is chiefly the responsibility of the Treasurer of Von Cramm. It is a responsibility not to be taken lightly. The duties of Treasurer of Von Cramm are primarily:
+1. To assure the smooth financial operation of the House
+2. To monitor and pay all legitimate bills owed by Von Cramm
+3. To act as liaison with Cornell University's Campus Life office in
+*  Establishing rents
+*  Billing residents through the University Bursar system, and
+*  Collecting funds from Campus Life
+4. To maintain accurate records of all income and expenses of Von Cramm
+5. To prepare biannual financial reports for the Board of Directors
+6. To calculate rent requirements and prepare the next year’s budget by late November
+7. To present the budget to the membership for discussion
+8. To provide SMC with monthly reports of all financial transactions
+9. To act as liaison with SMC in preparing quarterly financial statements and annual taxes.
+10. To coordinate Von Cramm’s efforts to maintain charitable actions and donations, an effort established in 2011 generally called VC Cares.<sup>15</sup>
+11. To purchase house gift (see Section VII. “Gift    Account”).<sup>16</sup>
+See the Bylaws of Von Cramm, Inc and the Treasurer's Handbook by Jim Moss and Dave Burchfield for a more complete description of these duties.
+
+The compensation for the office of Treasurer includes no house job, no HIP, no cook group, and 1/4 off rent for a single room54. The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer 
+cooks, their compensation should be increased to 1/3 off of rent for a single room<sup>17</sup><sup>18</sup>
+
+## Secretary
+The role of Secretary includes, but is not limited to, responsibility for:
+1. Meeting Minutes: The Secretary is responsible for taking detailed minutes of house meetings and Board meetings, and typing and posting those minutes in the foyer within 24 hours after the end of the meeting.
+2. Notice of Board Meetings: The Secretary is responsible for giving all notices of Board of Directors meetings.
+3. House Rules: The Secretary is responsible for recording and incorporating any amendments to the House Rules.
+4. Alumni Database: The Secretary is responsible for seeing that the alumni database is updated every semester in accordance with the procedures in the Secretary's Handbook.
+5. Newsletter: The Secretary is responsible for writing and publishing at least one newsletter each semester and making certain the newsletter is emailed to each alumnus in the database. It may be necessary for the Secretary        to recruit a member for assistance, as this works well as the member's HIP.
+6. Alumni Notification of Banquet: The Secretary must complete alumni notification of the banquet at least one month before the banquet. Notification can be accomplished through the newsletter.
+7. Cooking: The secretary may be asked to cook in case there are not enough people (less than three per day) to      fill out all cooking groups. If this happens, the president, the secretary and the house managers should take      turns each week to fill out that open spot. House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own  assigned days.<sup>19</sup>
+
+See the Bylaws of Von Cramm, Inc for a more complete description of these duties.
+
+Note: The Secretary should search out ways to record, consolidate and organize the written works of Von Cramm. This may include working with other officers to consolidate handbook materials, conglomerating stuff in the databases, or presenting information (newsletter or important meeting minutes) on our website. One area of overlap: The Secretary should work with the HM to ensure that a scrapbook is made (perhaps as a HIP) at least once a year.
+
+The compensation for the position of Secretary includes no house job, no HIP, 1/6 off rent for a single room<sup>20</sup>. 
+
+The Secretary still cooks<sup>21</sup> and is elected for a year.
+
+## Sustainability & Humanitarian Outreach Chair (SHOC)<sup>22</sup>
+
+The role of the SHOC is to ensure Von Cramm works towards environmental sustainability and human equity by minimizing our own impact on the environment and using our resources to work with the greater Cornell, Ithaca, and human community to support and invest in efforts towards systemic change. 
+
+The word humanitarian in this context is used to emphasize that our environmental efforts must go hand in hand with improving people’s lives, and that it is imperative to act with both sustaining Earth and the human community in mind.
+
+This position has a dynamic role in how it interacts with the co-op, Cornell and Ithaca communities and looks both inwards and outwards. Both the description and goals are intentionally not deliverable-based in order to give the SHOC the ability to shape and improve the duties of the position using their own critical-thinking skills and experience, and the position was conceived as an effort to investigate and expand how Von Cramm can best minimize its impact and leverage its resources and money for environmental and humanitarian goals.
+
+The SHOC is a house member elected by the house at the beginning (first house meeting) of each semester to serve a term of one semester. They must be a returning house member. They are responsible for weekly communication with all officers at officer meetings, and biweekly communication of their ideas and actions at house meetings. This transparent and consistent communication is key to the position. Regularly consulting the house with ideas and research before, during, and after acting on them is a critical part of this communication; actively and consistently incorporating house member feedback is an expectation. 
+
+Their responsibilities include, but are not limited to: 
+1.  Pursuing efforts to reduce resource consumption and waste production
+2.  Using Von Cramm’s resources in order to support environmental and humanitarian efforts in alignment with the stated values of our house 
+3.  Overseeing compost, recycling, and other waste streams.
+* Taking care of the compost pile.
+* Taking care of bottle return. 
+* Being fully aware of where our waste goes, what is being wasted, and working on how to minimize our waste in  humanitarian and environmentally sound ways.
+4.  Documenting and informing the house about their research and the progress of their efforts on a monthly basis.
+* Delivering a presentation at every other house meeting.
+* Creating a comprehensive document on what actions they have taken and when, and on their ideas and other proposed ideas to be stored on the public Google Drive andor github and accessible to house members and future holders of the position
+5.  Working with officer team to ensure that house purchases and decisions are durable and ecologically responsible. This includes but is not limited to: food, cleaning supplies, household supplies, furniture purchases, large equipment purchases, etc.
+6.  Working with House Managers on large projects to ensure that they are humanitarian and ecologically responsible efforts. 
+7.  Coordinating with Fun Team to host at least one education event per semester, such as a speaker or documentary screening, open to the greater Cornell community. 
+
+The SHOC is exempt from doing a HIP and does not need to participate in cook group, but must continue to do chores. If an officer must cook because the meal plan is not large enough to accommodate exceptions from cook groups, the SHOC will be the first asked to cook. 
+
+## Summer House Manager
+The Summer House Manager performs at least some functions of all officers not staying at the house during the summer. These may include collecting summer rent, overseeing Late Night, and moseying and signing in new Crammies. The Summer HM pays no rent for summer. If there are two, each pays half rent.
+
+### Footnotes
+
+[1]
+
+
