@@ -55,3 +55,7 @@
 * Secretary
 * Sustainability & Humanitarian Outreach Chair (SHOC)
 * Summer House Manager
+
+**[VIII. House Funds](https://github.com/Von-Cramm/VC-Constitution/wiki/VIII.-House-Funds)**
+* Checking Account
+* Gift Account
