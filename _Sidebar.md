@@ -64,3 +64,5 @@
 * Pool Table
 * Smoking
 * Scrapbook
+
+**[X. Amendments](https://github.com/Von-Cramm/VC-Constitution/wiki/X.-Amendments)**
