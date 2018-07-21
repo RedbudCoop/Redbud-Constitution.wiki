@@ -93,7 +93,7 @@ Neither Von Cramm Cooperative, Inc. nor Von Cramm Hall can operate without suffi
 11. To purchase house gift (see Section VII. “Gift    Account”).<sup>16</sup>
 See the Bylaws of Von Cramm, Inc and the Treasurer's Handbook by Jim Moss and Dave Burchfield for a more complete description of these duties.
 
-The compensation for the office of Treasurer includes no house job, no HIP, no cook group, and 1/4 off rent for a single room54. The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer 
+The compensation for the office of Treasurer includes no house job, no HIP, no cook group, and 1/4 off rent for a single room. The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer 
 cooks, their compensation should be increased to 1/3 off of rent for a single room<sup>17</sup><sup>18</sup>
 
 ## Secretary
@@ -145,6 +145,27 @@ The Summer House Manager performs at least some functions of all officers not st
 
 ### Footnotes
 
-[1]
+* [1] All house officer obligations passed 04/05/1998
+* [2] Passed 08/2002
+* [3] Amended 05/13/2018
+* [4] Passed 05/02/2010
+* [5] Passed 09/2014
+* [6] Passed 05/13/2018
+* [7] Passed 05/2004
+* [8] Passed 09/28/2014
+* [9] Passed 09/27/2015
+* [10] Passed 09/2014
+* [11] Passed 05/2004
+* [12] Passed 09/27/2015
+* [13] Passed 12/2013 (revised 09/2014)
+* [14] Passed 09/27/2015
+* [15] Passed 12/2013
+* [16] Passed 03/2016
+* [17] Passed 09/27/2015
+* [18] Passed 12/2013
+* [19] Passed 05/04
+* [20] Passed 09/27/2015
+* [21] Passed 04/2011
+* [22] Position added 05/13/2018
 
 
