@@ -38,3 +38,8 @@
 * Guestages
 * Infractions of Responsibilities
 * Exceptions
+
+**[House Meetings](https://github.com/Von-Cramm/VC-Constitution/wiki/VI.-House-Meetings)**
+* Quorum
+* Conduct and Discussion
+* Voting Rules
