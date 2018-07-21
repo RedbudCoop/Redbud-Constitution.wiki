@@ -39,7 +39,19 @@
 * Infractions of Responsibilities
 * Exceptions
 
-**[House Meetings](https://github.com/Von-Cramm/VC-Constitution/wiki/VI.-House-Meetings)**
+**[VI. House Meetings](https://github.com/Von-Cramm/VC-Constitution/wiki/VI.-House-Meetings)**
 * Quorum
 * Conduct and Discussion
 * Voting Rules
+
+**[VII. House Officers](https://github.com/Von-Cramm/VC-Constitution/wiki/VII.-House-Officers)**
+* House Officer Review
+* Rules Governing House Officers
+* Fun Team
+* President
+* House Managers
+* Stewards
+* Treasurer
+* Secretary
+* Sustainability & Humanitarian Outreach Chair (SHOC)
+* Summer House Manager
