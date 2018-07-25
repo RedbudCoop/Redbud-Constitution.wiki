@@ -67,3 +67,14 @@
 * Scrapbook
 
 **[X. Amendments](https://github.com/Von-Cramm/VC-Constitution/wiki/X.-Amendments)**
+
+**[Appendix A - Summer House Rules](https://github.com/Von-Cramm/VC-Constitution/wiki/Appendix-A---Von-Cramm-Summer-House-Rules)**
+* Rationale
+* Occupancy Period
+* Payment
+* Responsibilities
+* Etiquette
+* Miscellaneous
+* Safety & Security
+* Infraction of Rules
+
