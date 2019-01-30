@@ -29,7 +29,7 @@ The President is the leader of the house, and determines the direction that Von 
 4. Liaison: The President serves as the representative of Von Cramm in all dealings with Cornell University (excluding financial matters and House Manager Activities), the police, and extramural groups such as an Inter-Cooperative Union (ICU). The president is always defined as a member of the Von Cramm Board of Directors and is the organic link between the house and its board.
 5. Secret Baron: The President is encouraged for overseeing Secret Baron, which is a gift exchange between the house members. This includes signing up interested members, and assigning Secret Barons among them, in time to run the event the last week of classes.
 6. Special Events: The President is responsible for overseeing the special events of the house such as community service projects, ICC activities, and other special house activities. This excludes the house social, which the Fun Team runs. The VC President is responsible for coordinating biannual co-operative events.<sup>5</sup>  The VC President is responsible for organizing a mandatory Consent-Ed workshop at the beginning of the semester.<sup>6</sup> 
-7. Cooking: The President may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take turns each week to fill out that open spot.<sup>7<sup> House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own assigned days. The President is responsible for house administration and representation.<sup>8</sup>
+7. Cooking: The President may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take turns each week to fill out that open spot<sup>7</sup>. House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own assigned days. The President is responsible for house administration and representation. <sup>8</sup>
 
 See the Bylaws of Von Cramm, Inc for a more complete description of these duties.
 
@@ -54,7 +54,7 @@ The role of House Managers (HMs) is to ensure that Von Cramm Hall is maintained 
 * all supplies necessary for accomplishing the above   responsibilities
 10. Lockdown: HMs are responsible for ensuring that the house is shut down and secure every evening. This includes closing and locking all doors and locking all ground accessible windows. Lights must be turned off also.
 11. Parking Permits: HMs are responsible for distributing parking permit forms to members with cars, collecting the forms, and turning them into Campus Life. Billing is done through the Treasurer.
-12. Cooking: House Managers may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take   turns each week to fill out that open spot.<sup>11<sup> House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a     position in case someone misses his/her cooking group. All cooking groups are responsible for their own    assigned days.<sup>12</sup>
+12. Cooking: House Managers may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take   turns each week to fill out that open spot.<sup>11</sup> House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a     position in case someone misses his/her cooking group. All cooking groups are responsible for their own    assigned days.<sup>12</sup>
 
 See the Bylaws of Von Cramm, Inc and the House Manager's’ Handbook by Matt Patrick for a more complete description of these duties.
 
@@ -94,7 +94,7 @@ Neither Von Cramm Cooperative, Inc. nor Von Cramm Hall can operate without suffi
 See the Bylaws of Von Cramm, Inc and the Treasurer's Handbook by Jim Moss and Dave Burchfield for a more complete description of these duties.
 
 The compensation for the office of Treasurer includes no house job, no HIP, no cook group, and 1/4 off rent for a single room. The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer 
-cooks, their compensation should be increased to 1/3 off of rent for a single room.<sup>19</sup><sup>20</sup>
+cooks, their compensation should be increased to 1/3 off of rent for a single room.<sup>19</sup><sup>,</sup><sup>20</sup>
 
 ## Secretary
 The role of Secretary includes, but is not limited to, responsibility for:
@@ -104,17 +104,17 @@ The role of Secretary includes, but is not limited to, responsibility for:
 4. Alumni Database: The Secretary is responsible for seeing that the alumni database is updated every semester in accordance with the procedures in the Secretary's Handbook.
 5. Newsletter: The Secretary is responsible for writing and publishing at least one newsletter each semester and making certain the newsletter is emailed to each alumnus in the database. It may be necessary for the Secretary        to recruit a member for assistance, as this works well as the member's HIP.
 6. Alumni Notification of Banquet: The Secretary must complete alumni notification of the banquet at least one month before the banquet. Notification can be accomplished through the newsletter.
-7. Cooking: The secretary may be asked to cook in case there are not enough people (less than three per day) to      fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take      turns each week to fill out that open spot.<sup>21<sup> House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own  assigned days.<sup>22</sup>
+7. Cooking: The secretary may be asked to cook in case there are not enough people (less than three per day) to      fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take      turns each week to fill out that open spot.<sup>21</sup> House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own  assigned days.<sup>22</sup>
 
 See the Bylaws of Von Cramm, Inc for a more complete description of these duties.
 
 Note: The Secretary should search out ways to record, consolidate and organize the written works of Von Cramm. This may include working with other officers to consolidate handbook materials, conglomerating stuff in the databases, or presenting information (newsletter or important meeting minutes) on our website. One area of overlap: The Secretary should work with the HM to ensure that a scrapbook is made (perhaps as a HIP) at least once a year.
 
-The compensation for the position of Secretary includes no house job, no cook group, no HIP, 1/6 off rent for a single room<sup>23</sup><sup>24<sup>. 
+The compensation for the position of Secretary includes no house job, no cook group, no HIP, 1/6 off rent for a single room<sup>23</sup><sup>,</sup><sup>24</sup>. 
 
-The Secretary is elected for a year.<sup>24<sup><sup>26<sup>
+The Secretary is elected for a year.<sup>25</sup><sup>,</sup><sup>26</sup>
 
-## Sustainability & Humanitarian Outreach Chair (SHOC)<sup>22</sup>
+## Sustainability & Humanitarian Outreach Chair (SHOC)<sup>27</sup>
 
 The role of the SHOC is to ensure Von Cramm works towards environmental sustainability and human equity by minimizing our own impact on the environment and using our resources to work with the greater Cornell, Ithaca, and human community to support and invest in efforts towards systemic change. 
 
