@@ -154,23 +154,23 @@ The Summer House Manager performs at least some functions of all officers not st
 * [7]  Passed 01/27/2019
 * [8]  Passed 05/2004
 * [9]  Passed 09/28/2014
-* [11] Passed 01/27/2019
-* [12] Passed 09/27/2015
-* [13] Passed 09/2014
-* [14] Passed 05/2004
-* [15] Passed 09/27/2015
-* [16] Passed 12/2013 (revised 09/2014)
-* [17] Passed 09/27/2015
-* [18] Passed 12/2013
-* [19] Passed 03/2016
-* [20] Passed 09/27/2015
-* [21] Passed 01/27/2019
-* [22] Passed 12/2013
-* [23] Passed 05/04
-* [24] Passed 01/27/2019
-* [25] Passed 09/27/2015
-* [26] Passed 01/27/2019
-* [27] Passed 04/2011
-* [28] Position added 05/13/2018
+* [10] Passed 01/27/2019
+* [11] Passed 09/27/2015
+* [12] Passed 09/2014
+* [13] Passed 05/2004
+* [14] Passed 09/27/2015
+* [15] Passed 12/2013 (revised 09/2014)
+* [16] Passed 09/27/2015
+* [17] Passed 12/2013
+* [18] Passed 03/2016
+* [19] Passed 09/27/2015
+* [20] Passed 01/27/2019
+* [21] Passed 12/2013
+* [22] Passed 05/04
+* [23] Passed 01/27/2019
+* [24] Passed 09/27/2015
+* [25] Passed 01/27/2019
+* [26] Passed 04/2011
+* [27] Position added 05/13/2018
 
 
