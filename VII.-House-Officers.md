@@ -29,13 +29,13 @@ The President is the leader of the house, and determines the direction that Von 
 4. Liaison: The President serves as the representative of Von Cramm in all dealings with Cornell University (excluding financial matters and House Manager Activities), the police, and extramural groups such as an Inter-Cooperative Union (ICU). The president is always defined as a member of the Von Cramm Board of Directors and is the organic link between the house and its board.
 5. Secret Baron: The President is encouraged for overseeing Secret Baron, which is a gift exchange between the house members. This includes signing up interested members, and assigning Secret Barons among them, in time to run the event the last week of classes.
 6. Special Events: The President is responsible for overseeing the special events of the house such as community service projects, ICC activities, and other special house activities. This excludes the house social, which the Fun Team runs. The VC President is responsible for coordinating biannual co-operative events.<sup>5</sup>  The VC President is responsible for organizing a mandatory Consent-Ed workshop at the beginning of the semester.<sup>6</sup> 
-7. Cooking: The President may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the president, the secretary and the house managers should take turns each week to fill out that open spot. House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own assigned days. The President is responsible for house administration and representation.<sup>7</sup>
+7. Cooking: The President may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take turns each week to fill out that open spot.<sup>7<sup> House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own assigned days. The President is responsible for house administration and representation.<sup>8</sup>
 
 See the Bylaws of Von Cramm, Inc for a more complete description of these duties.
 
-Note: The President is the individual ultimately responsible for the activities of the house as a whole. At times, the     police demand that a person step forward to take responsibility for any loud gatherings (and risk arrest if the problem    isn’t solved).<sup>8</sup> This is the President's responsibility.
+Note: The President is the individual ultimately responsible for the activities of the house as a whole. At times, the     police demand that a person step forward to take responsibility for any loud gatherings (and risk arrest if the problem    isn’t solved).<sup>9</sup> This is the President's responsibility.
 
-The compensation for the office of President: no house job, no cooking, fall HIP, 1/4 off rent of a single room<sup>9</sup>. The President is elected for a semester.
+The compensation for the office of President: no house job, no cooking, fall HIP, 1/4 off rent of a single room<sup>10</sup>. The President is elected for a semester.
 
 ## House Managers
 The role of House Managers (HMs) is to ensure that Von Cramm Hall is maintained as a clean, well-running facility. This includes, but is not limited to, responsibility for:
@@ -47,18 +47,18 @@ The role of House Managers (HMs) is to ensure that Von Cramm Hall is maintained 
 6. Room Assignments: HMs are responsible for ensuring that room assignments are administered in accordance with the House Rules, and that any check-in or check-out procedures are followed.
 7. House Points: HMs keep accurate records of all members' house points.
 8. Deposit charges: HMs keep accurate records of all charges against a person’s deposit, such as damages, failure to complete HIPs, or fines. They are responsible for transmitting this information to the Treasurer at the end of the semester.
-9. House Supplies: HMs must purchase all house supplies not associated with the meal plan.<sup>9</sup> This includes, but       is not limited to:
+9. House Supplies: HMs must purchase all house supplies not associated with the meal plan.<sup>10</sup> This includes, but       is not limited to:
 * Toilet paper, trash bags, light bulbs
 * Beast soap, hand soap, sponges, scrubbers, cleaning solutions
 * Tools, darts, ping-pong balls, pool cues
 * all supplies necessary for accomplishing the above   responsibilities
 10. Lockdown: HMs are responsible for ensuring that the house is shut down and secure every evening. This includes closing and locking all doors and locking all ground accessible windows. Lights must be turned off also.
 11. Parking Permits: HMs are responsible for distributing parking permit forms to members with cars, collecting the forms, and turning them into Campus Life. Billing is done through the Treasurer.
-12. Cooking: House Managers may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the president, the secretary and the house managers should take   turns each week to fill out that open spot. House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a     position in case someone misses his/her cooking group. All cooking groups are responsible for their own    assigned days.<sup>10</sup>
+12. Cooking: House Managers may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take   turns each week to fill out that open spot.<sup>11<sup> House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a     position in case someone misses his/her cooking group. All cooking groups are responsible for their own    assigned days.<sup>12</sup>
 
 See the Bylaws of Von Cramm, Inc and the House Manager's’ Handbook by Matt Patrick for a more complete description of these duties.
 
-Note: HMs are not responsible for keeping track of contracts in any way. They are not responsible for the small appliances related to meal plan, including but not limited to, the coffee maker, toaster, and blender (this is a Steward responsibility). The compensation for the two House Managers is no house job, no cooking, no HIP, and 1/2 off rent of a single room<sup>11</sup>. House Managers are elected for a year.<sup>12</sup>
+Note: HMs are not responsible for keeping track of contracts in any way. They are not responsible for the small appliances related to meal plan, including but not limited to, the coffee maker, toaster, and blender (this is a Steward responsibility). The compensation for the two House Managers is no house job, no cooking, no HIP, and 1/2 off rent of a single room<sup>13</sup>. House Managers are elected for a year.<sup>14</sup>
 
 ## Stewards
 The Stewards are responsible for filling Crammies' stomachs. This includes, but is not limited to:
@@ -73,7 +73,7 @@ The Stewards are responsible for filling Crammies' stomachs. This includes, but 
 9. Kitchen Small Appliances: As they are directly related to food preparation, the Stewards are responsible for purchasing all small appliances for the kitchen, including but not limited to: the toaster oven, coffee makers, blender. More expensive items (such as a new fridge, new Beast, or kitchen shelving) should be dealt with by the Stewards, House Managers, and Treasurers together.
 10. Stewards are responsible for finding as many local sources of food as possible. This includes buying local meat and purchasing CSA shares from farms in the region. They are responsible for purchasing and collecting this food.
 
-See the Bylaws of Von Cramm, Inc for a more complete description of these duties. The compensation for the two stewards includes no house job, no cooking, no HIP, and 3/4 off rent for a single room<sup>13</sup>. Stewards are elected for a year.<sup>14</sup>
+See the Bylaws of Von Cramm, Inc for a more complete description of these duties. The compensation for the two stewards includes no house job, no cooking, no HIP, and 3/4 off rent for a single room<sup>15</sup>. Stewards are elected for a year.<sup>16</sup>
 
 ## Treasurer
 Neither Von Cramm Cooperative, Inc. nor Von Cramm Hall can operate without sufficient funds. Making sure those funds are available and are used wisely is chiefly the responsibility of the Treasurer of Von Cramm. It is a responsibility not to be taken lightly. The duties of Treasurer of Von Cramm are primarily:
@@ -89,12 +89,12 @@ Neither Von Cramm Cooperative, Inc. nor Von Cramm Hall can operate without suffi
 7. To present the budget to the membership for discussion
 8. To provide SMC with monthly reports of all financial transactions
 9. To act as liaison with SMC in preparing quarterly financial statements and annual taxes.
-10. To coordinate Von Cramm’s efforts to maintain charitable actions and donations, an effort established in 2011 generally called VC Cares.<sup>15</sup>
-11. To purchase house gift (see Section VII. “Gift    Account”).<sup>16</sup>
+10. To coordinate Von Cramm’s efforts to maintain charitable actions and donations, an effort established in 2011 generally called VC Cares.<sup>17</sup>
+11. To purchase house gift (see Section VII. “Gift    Account”).<sup>18</sup>
 See the Bylaws of Von Cramm, Inc and the Treasurer's Handbook by Jim Moss and Dave Burchfield for a more complete description of these duties.
 
 The compensation for the office of Treasurer includes no house job, no HIP, no cook group, and 1/4 off rent for a single room. The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer 
-cooks, their compensation should be increased to 1/3 off of rent for a single room<sup>17</sup><sup>18</sup>
+cooks, their compensation should be increased to 1/3 off of rent for a single room<sup>19</sup><sup>20</sup>
 
 ## Secretary
 The role of Secretary includes, but is not limited to, responsibility for:
@@ -104,15 +104,15 @@ The role of Secretary includes, but is not limited to, responsibility for:
 4. Alumni Database: The Secretary is responsible for seeing that the alumni database is updated every semester in accordance with the procedures in the Secretary's Handbook.
 5. Newsletter: The Secretary is responsible for writing and publishing at least one newsletter each semester and making certain the newsletter is emailed to each alumnus in the database. It may be necessary for the Secretary        to recruit a member for assistance, as this works well as the member's HIP.
 6. Alumni Notification of Banquet: The Secretary must complete alumni notification of the banquet at least one month before the banquet. Notification can be accomplished through the newsletter.
-7. Cooking: The secretary may be asked to cook in case there are not enough people (less than three per day) to      fill out all cooking groups. If this happens, the president, the secretary and the house managers should take      turns each week to fill out that open spot. House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own  assigned days.<sup>19</sup>
+7. Cooking: The secretary may be asked to cook in case there are not enough people (less than three per day) to      fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take      turns each week to fill out that open spot.<sup>21<sup> House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own  assigned days.<sup>22</sup>
 
 See the Bylaws of Von Cramm, Inc for a more complete description of these duties.
 
 Note: The Secretary should search out ways to record, consolidate and organize the written works of Von Cramm. This may include working with other officers to consolidate handbook materials, conglomerating stuff in the databases, or presenting information (newsletter or important meeting minutes) on our website. One area of overlap: The Secretary should work with the HM to ensure that a scrapbook is made (perhaps as a HIP) at least once a year.
 
-The compensation for the position of Secretary includes no house job, no HIP, 1/6 off rent for a single room<sup>20</sup>. 
+The compensation for the position of Secretary includes no house job, no cook group, no HIP, 1/6 off rent for a single room<sup>23</sup><sup>24<sup>. 
 
-The Secretary still cooks<sup>21</sup> and is elected for a year.
+The Secretary is elected for a year.<sup>24<sup><sup>26<sup>
 
 ## Sustainability & Humanitarian Outreach Chair (SHOC)<sup>22</sup>
 
@@ -145,27 +145,32 @@ The Summer House Manager performs at least some functions of all officers not st
 
 ### Footnotes
 
-* [1] All house officer obligations passed 04/05/1998
-* [2] Passed 08/2002
-* [3] Amended 05/13/2018
-* [4] Passed 05/02/2010
-* [5] Passed 09/2014
-* [6] Passed 05/13/2018
-* [7] Passed 05/2004
-* [8] Passed 09/28/2014
-* [9] Passed 09/27/2015
-* [10] Passed 09/2014
-* [11] Passed 05/2004
+* [1]  All house officer obligations passed 04/05/1998
+* [2]  Passed 08/2002
+* [3]  Amended 05/13/2018
+* [4]  Passed 05/02/2010
+* [5]  Passed 09/2014
+* [6]  Passed 05/13/2018
+* [7]  Passed 01/27/2019
+* [8]  Passed 05/2004
+* [9]  Passed 09/28/2014
+* [11] Passed 01/27/2019
 * [12] Passed 09/27/2015
-* [13] Passed 12/2013 (revised 09/2014)
-* [14] Passed 09/27/2015
-* [15] Passed 12/2013
-* [16] Passed 03/2016
+* [13] Passed 09/2014
+* [14] Passed 05/2004
+* [15] Passed 09/27/2015
+* [16] Passed 12/2013 (revised 09/2014)
 * [17] Passed 09/27/2015
 * [18] Passed 12/2013
-* [19] Passed 05/04
+* [19] Passed 03/2016
 * [20] Passed 09/27/2015
-* [21] Passed 04/2011
-* [22] Position added 05/13/2018
+* [21] Passed 01/27/2019
+* [22] Passed 12/2013
+* [23] Passed 05/04
+* [24] Passed 01/27/2019
+* [25] Passed 09/27/2015
+* [26] Passed 01/27/2019
+* [27] Passed 04/2011
+* [28] Position added 05/13/2018
 
 
