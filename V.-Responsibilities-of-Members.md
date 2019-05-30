@@ -8,7 +8,7 @@ House members are expected to do a house job and do it well. The jobs are expect
 
 ## HIPs
 It is required that each resident complete an eight-hour House Improvement Project per semester. The HIP must be completed before the room lottery in order to get the points credited (or special arrangements must be made with the house manager).
-If a HIP is not done for a semester (excluding exempt officers), $50.00 will be taken out of the security deposit when   the Crammie leaves. The Crammie can make up the HIP at any time to get back the money.<sup>2</sup>
+If a HIP is not done for a semester (excluding exempt officers), 2.5 infractions will be issued. The Crammie can make up the HIP within a semester to remove the infractions from their record.<sup>2</sup>
 
 ## Rooms and Keys
 Anyone on meal plan who does not live in the Cramm will be given the door code. Every Crammie, upon leaving, is expected to return any room keys. Otherwise, $20 per key will be taken out of the returned incidental fee. If the house manager decides that the lock must be changed, that cost will be deducted from the incidental fee as well.<sup>3</sup>
