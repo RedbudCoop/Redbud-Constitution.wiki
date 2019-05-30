@@ -141,7 +141,10 @@ Their responsibilities include, but are not limited to:
 The SHOC is exempt from doing a HIP and does not need to participate in cook group, but must continue to do chores. If an officer must cook because the meal plan is not large enough to accommodate exceptions from cook groups, the SHOC will be the first asked to cook. 
 
 ## Summer House Manager
-The Summer House Manager performs at least some functions of all officers not staying at the house during the summer. These may include collecting summer rent, overseeing Late Night, and moseying and signing in new Crammies. The Summer HM pays no rent for summer. If there are two, each pays half rent.
+The Summer House Manager performs at least some functions of all officers present during the regular academic semester. These may include collecting summer rent and the activity fee, overseeing chores, and signing in new Crammies. The Summer HM pays no rent for summer. If there are two, each pays half rent.<sup>28</sup>
+
+## Summer Steward<sup>28</sup>
+The Summer House Steward is responsible for overseeing Late Night and buying staple food items for the house each week. The Summer Steward pays no rent for summer.
 
 ### Footnotes
 
@@ -172,5 +175,6 @@ The Summer House Manager performs at least some functions of all officers not st
 * [25] Passed 01/27/2019
 * [26] Passed 04/2011
 * [27] Position added 05/13/2018
+* [28] Passed 04/28/2019
 
 
