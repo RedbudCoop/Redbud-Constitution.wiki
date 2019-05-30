@@ -5,24 +5,24 @@ Every time a spot in a room opens, the spot is given to the Crammie with the mos
 
 As long as a Crammie does their HIP for the semester (assuming they're not exempt because of officer status), they are given squatter's rights.<sup>1</sup>
 
-There are currently 19 singles and 7 doubles in the house. The apartment counts as a double, with its adjoining room, a double. 
+There are currently 19 singles and 6 doubles, and 1 triple in the house. The apartment counts as a triple, with its adjoining room, a double. 
 
-The need may arise to change the room location of members based on needs of the house (usually to rearrange to        give space to prospective members needed to fill the house, after the room selection and even moving in has been     done). The potential room changes will first be based on house points and subsequently decided by drawing out of a    hat.
+The need may arise to change the room location of members based on needs of the house (usually to rearrange to give space to prospective members needed to fill the house, after the room selection and even moving in has been done). The potential room changes will first be based on house points and subsequently decided by drawing out of a hat.
 
 ## Meals
 See Meal Plan section of the house rules.
 
 ## Room Furniture
-The house supplies a desk, a mattress, and a bed-frame. Painting the nice wooden doors is not allowed, and is against fire codes.
+The house supplies a desk, a mattress, a bed-frame, a desk lamp, a chair, a trash can, a recycling bin, blinds, a dresser, and a closet. Painting the nice wooden doors is not allowed, and is against fire codes.
 
 ## Parking
-House members have first pick for parking lot spaces in front of the house. However, since they are ultimately owned      by Cornell, they can be sold to other people if they are not filled.<sup>2</sup>
+Parking lot spaces in front of the house are owned by Cornell. Von Cramm will pay for up to two parking spaces to Crammies who will lend their car for officer duties. Officers, particularly one steward and one HM, have priority for claiming the parking passes. If officers do not claim the parking passes, another house member may claim the parking pass.<sup>7</sup>
 
 ## Laundry
 Use of the washing machine and dryer is included in housing charges and detergent is PC. People not living in the house must pay $15 dollars a semester for use of the laundry facilities.
 
 ## TV/Projector
-The TV has basic cable service. Procedure for who has the say about which program to watch is that the first person there can dictate what show to watch, at least for the duration of the program. People may reserve any time they wish to watch a program or use the projector in the future. The TV/projector must remain in public rooms.<sup>3</sup>
+Procedure for who has the say about which program to watch is that the first person there can dictate what show to watch, at least for the duration of the program. People may reserve any time they wish to watch a program or use the projector in the future. The projector must remain in public rooms.<sup>3</sup>
 
 ## Computer
 The house has a PC computer. Crammies may reserve up to seven hours per week of computer time. If someone wants to use the computer but does not have reserve time, and someone is on but it's not reserved, a one-hour waiting list may be initiated. The house provides toner and printer paper.<sup>4</sup>
@@ -40,3 +40,4 @@ A visitor planning to sleep in the living room overnight should seek house permi
 * [4] Passed 10/2016
 * [5] Passed 05/2004
 * [6] Passed 12/06/2011
+* [7] Passed 04/28/2019
