@@ -3,7 +3,7 @@
 
 ## Rationale
 
-These House Rules outline policies and guidelines for behavior for summer house members in hopes of protecting their well-being, preventing conflict, and aiding in conflict resolution. Most of these rules are abridged and adapted from Von Cramm’s constitution (available online at www.rso.cornell.edu/voncramm/documents.php) to better apply to the summer living situation for members who may or may not be Crammies. Extra policies have been added that reflect foreseen or past issues particular to the summer.
+These House Rules outline policies and guidelines for behavior for summer house members in hopes of protecting their well-being, preventing conflict, and aiding in conflict resolution. Most of these rules are abridged and adapted from Von Cramm’s constitution to better apply to the summer living situation for members who may or may not be Crammies. Extra policies have been added that reflect foreseen or past issues particular to the summer.
 
 
 ## Occupancy Period
@@ -40,7 +40,7 @@ House managers and emergency personnel reserve the right to enter your room with
 ## Etiquette
 
 ### Guests
-Members that have a guest over for more than 2 days (more than a weekend) should email the house to let them        know. Guests staying for 7 or more consecutive days must pay rent and fulfill house responsibilities including late      night and chores. Members should also email the house if they plan on having more than 3-4 guests over at any time      out of courtesy. Any damage done by a guest will be repaired with money from the host’s security deposit.
+Members that have a guest over for more than 2 days (more than a weekend) should email the house to let them know. Guests staying for 7 or more consecutive days must pay rent and fulfill house responsibilities including late night and chores. Members should also email the house if they plan on having more than 3-4 guests over at any time out of courtesy. Any damage done by a guest will be repaired with money from the host’s security deposit.
 
 ### Social Gatherings
 Any event held at Von Cramm with a proposed attendance of greater than 10 people must be approved by the house via a house meeting vote. Events held at Von Cramm must be open to all house residents. House members can request to use house activity fee funds for their event. House members must propose their event and, if requesting house activity fee funds, a budget to the Summer HM(s) at least 24 hours prior to the house meeting before their proposed event date.  An event which requests house activity fee funds is subject to a special vote (see Section VI). Any other events are subject to a majority vote (see Section VI).<sup>2</sup>
