@@ -15,9 +15,9 @@ Anyone on meal plan who does not live in the Cramm will be given the door code. 
 Every Crammie, upon moving into their room is required to fill out a Room Inventory & Condition (RIC) form.<sup>24</sup> Every Crammie, upon moving out of a room, is expected to return room keys to an officer and to arrange to have an officer conduct a brief inspection of the room to ensure the room is left in good order. Failure to fulfill responsibility to have this inspection conducted will result in a $200 fine.<sup>4</sup><sup>5</sup> Leaving a room trashed or with extensive damage as determined by the officer team (excluding any damage asserted by the resident in their RIC form) will result in a $40 fine. The fine for leaving a room trashed or with extensive damage and the fine for failing to conduct an inspection will be billed through Bursar.<sup>24</sup>
 
 ## House Cleanup
-House Cleanup occurs either the weekend before or the weekend after classes begin, from 8 am to whenever, usually no later than 6 pm. It is followed by a dinner. All house members must participate. Those who will be away must make special arrangements with the house manager.<sup>6</sup>
+House Cleanup occurs either the weekend before or the weekend after classes begin, from 8 am to whenever, usually no later than 6 pm, though it may go later, and members are expected to continue to participate.<sup>24</sup> It is followed by a dinner. All house members must participate. Those who will be away must make special arrangements with the house manager.<sup>6</sup>
 
-If a person skips house cleanup at the beginning of an academic semester, they have one month to make up the work in an agreed upon way. Failure to do so will result in a deduction from their incidental fee of $50.<sup>7</sup>
+If a person skips house cleanup at the beginning of an academic semester, they have one month to make up the work in an agreed upon way. Failure to do so will result in 3 infractions.<sup>24</sup>
 
 ## Kitchen Sanitation and Etiquette
 * Don’t put meat in the compost
