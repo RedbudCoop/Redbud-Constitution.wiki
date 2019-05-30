@@ -61,14 +61,6 @@ Any event held at Von Cramm with a proposed attendance of greater than 10 people
 ### Smoking
 Smoking is not permitted in the house.
 
-## Summer Officers
-
-### Summer House Manager
-The Summer House Manager performs at least some functions of all officers present during the regular academic semester. These may include collecting summer rent and the activity fee, overseeing chores, and signing in new Crammies. The Summer HM pays no rent for summer. If there are two, each pays half rent.<sup>2</sup>
-
-### Summer Steward
-The Summer House Steward is responsible for overseeing Late Night and buying staple food items for the house each week. The Summer Steward pays no rent for summer.<sup>2</sup>
-
 ## Miscellaneous
 
 ### Pool Table
