@@ -17,7 +17,7 @@ Every Crammie, upon moving into their room is required to fill out a Room Invent
 ## House Cleanup
 House Cleanup occurs either the weekend before or the weekend after classes begin, from 8 am to whenever, usually no later than 6 pm. It is followed by a dinner. All house members must participate. Those who will be away must make special arrangements with the house manager.<sup>6</sup>
 
-If a person skips house cleanup at the beginning of an academic semester, they have one month to make up the work in an agreed upon way. Failure to do so will result in a fine of $50.<sup>7</sup>
+If a person skips house cleanup at the beginning of an academic semester, they have one month to make up the work in an agreed upon way. Failure to do so will result in a deduction from their incidental fee of $50.<sup>7</sup>
 
 ## Kitchen Sanitation and Etiquette
 * Don’t put meat in the compost
@@ -38,7 +38,7 @@ Every cooking group is expected to do late night for that day. Late night involv
 * Sweep and mop the floors
 
 ## Payment
-Housing charges cover everything room, utilities except phone, and meal plan.<sup>8</sup> For non-residents, the meal plan costs the same if they cook, and it costs extra—as determined by the stewards—if the non-resident chooses not to cook. Billing is done once a semester through the Cornell Bursar.<sup>9</sup> Summer residents must pay the upcoming months' rents before they live here and will be billed each month, in addition to having a $200 deposit with the house.<sup>10</sup> Summer rent is determined by the following formula:
+Housing charges cover everything room, utilities except phone, and meal plan.<sup>8</sup> For non-residents, the meal plan costs the same if they cook, and it costs extra—as determined by the stewards—if the non-resident chooses not to cook. Billing is done once a semester through the Cornell Bursar.<sup>9</sup> Summer residents must pay the upcoming months' rents before they live here and will be billed each month, in addition to having a $200 incidental fee with the house.<sup>10</sup> This incidental fee will be returned in full at the end of a member's residence at Von Cramm minus any charges incurred during their residence as outlined in the Constitution. Summer rent is determined by the following formula:
 (the current cost of living in a single for a semester) / (50-60) per week.<sup>11</sup> This is rate is for past, current, and future Crammies; summer rent for non-Crammies is this rate plus $20. Every house member is also required to pay a semesterly activity fee of $35.<sup>12</sup>
 
 ## Banquet
@@ -61,12 +61,12 @@ Points are awarded on the following basis:
 * One semester living in a triple room<sup>16</sup>: 15
 * Moving from one single to another single:   -25
 
-If there is no record of how many points a returning Crammie had, it is assumed that the person had 30 points per semester that the person lived here.   HIPs must be done before the room selection for the points to count toward the    next semester (or special arrangements must be made with the house manager). HIPs must be proposed to and      approved by House Managers. Satisfactory completion is determined by House Managers. Points will be awarded accordingly.<sup>17</sup>
+If there is no record of how many points a returning Crammie had, it is assumed that the person had 30 points per semester that the person lived here.   HIPs must be done before the room selection for the points to count toward the next semester (or special arrangements must be made with the house manager). HIPs must be proposed to and approved by House Managers. Satisfactory completion is determined by House Managers. Points will be awarded accordingly.<sup>17</sup>
 
 ## Guestages
 It has generally been the policy that guests have been tolerated (or encouraged) for a week, after which they are expected to pay weekly at the same rate as anyone else, and cook and clean side by side with us. If the stay is long enough, permission should be sought. No squatter's rights have been granted to guests, although they can earn points. However, if the guest stays with someone who has a single, the person with the single doesn't earn points for living in a double.
 
-Anyone who is a guest at Von Cramm for more than two weeks and does not have a local residence is charged 50% of the living cost (excluding meal plan cost) plus the full cost of meal plan if they are on meal plan. Any damage done by a guest will be repaired with money from the host's security deposit. Special arrangements may be made in   extenuating circumstances.<sup>18</sup>
+Anyone who is a guest at Von Cramm for more than two weeks and does not have a local residence is charged 50% of the living cost (excluding meal plan cost) plus the full cost of meal plan if they are on meal plan. Any damage done by a guest will be repaired with money from the host's incidental fee. Special arrangements may be made in   extenuating circumstances.<sup>18</sup>
 
 ## Infractions of responsibilities
 An infraction is committed in the event that a house member does not complete one of the following:
@@ -75,21 +75,21 @@ An infraction is committed in the event that a house member does not complete on
 * Attend house meeting <sup>19</sup>
 * Any other offence deemed serious enough by the house officers.<sup>20</sup>
 
-If a house member commits three (3) infractions, they are not permitted to live at the Cramm the following        Semester. Summer and fall terms are viewed as different semesters under this rule.   If a house member commits five      in one semester (5) infractions, their lease is terminated immediately. If a house member accumulates 7 or more infractions on their record during their entire time at Von Cramm (non-consecutive) they will not be invited back to    live at the Cramm. In each situation, any refund is determined by Campus Life (see contract).
+If a house member commits three (3) infractions, they are not permitted to live at the Cramm the following semester. Summer and fall terms are viewed as different semesters under this rule.   If a house member commits five in one semester (5) infractions, their lease is terminated immediately. If a house member accumulates 7 or more infractions on their record during their entire time at Von Cramm (non-consecutive) they will not be invited back to live at the Cramm. In each situation, any refund is determined by Campus Life (see contract).
 
-In general, some form of warning is given before an infraction is written up against an individual as outlined below. Infractions are cumulative, regardless of what type. Officers should discuss whether an infraction has been committed for a given offence before officially filing the infraction against the individual in question.<sup>21</sup>
+In general, some form of warning is given before an infraction is written up against an individual as outlined below. Infractions are cumulative, regardless of what type. Officers should discuss whether an infraction has been committed for a given offense before officially filing the infraction against the individual in question.<sup>21</sup>
 
 The conditions for committing a house chore infraction are as follows (days can change but time between events should remain the same):
 1. House chores are due Sunday at midnight.
 2. Both house managers (HMs) check for completion of chores on Monday evening.
 3. HMs decide that a reasonable effort has not been made to complete the chore. In this case, HMs document the current progress of the chore in a detailed and understandable manner.
 4. HMs contact the person responsible for the chore, either verbally or with a written note, and informs them of what the person needs to do to complete the chore satisfactorily.
-5. The infraction occurs if the person does not complete the chore to the HMs’ satisfaction within 24 hours of contacting the member verbally or with a note, whichever comes  first.
+5. The infraction occurs if the person does not complete the chore to the HMs’ satisfaction within 24 hours of contacting the member verbally or with a note, whichever comes first.
 
 The conditions for committing a cook group infraction are outlined in the section titled Meal Plan. They are summarized as followed, but the other section is the full policy:
 1. External meal planners can receive infractions that impact their standing with the meal plan in the same way they impact house standing. Additionally at three infractions, the external meal planner does not receive house points for that semester.
 2. Failure to complete their meal plan responsibility (cook group, floater, or clean up crew) earns the member an infraction.
-3. Meal plan infractions may be erased by completing two shifts other people without them taking a shift for you or through some other arrangement make with your cook group. Stewards must be informed in order for an infraction to be made up.
+3. Meal plan infractions may be erased by completing two shifts for other people without them taking a shift for you or through some other arrangement made with your cook group. Stewards must be informed in order for an infraction to be made up.
 4. In the case of prelims, an infraction may be erased by doing only one additional shift rather than two.
 5. In the case of illness—both physical and mental—an infraction may not be awarded if a reasonable effort to find a sub is made. A reasonable effort is defined under the meal plan section.<sup>22</sup>
 
@@ -107,7 +107,7 @@ Those who do not plan on living in Von Cramm the following semester but for whom
 
 Infractions last for 6 months or one academic semester from when a person first signs a contract to live in the house, and are reset to zero after this period has passed (summer months are considered a ‘semester’)
 
-Exceptions for an infraction will be made only in case of sickness, injury or serious emergency or crisis. If a majority     of the house contests the eviction or ‘un-invitation’ of a house member, the decision will go to a vote.
+Exceptions for an infraction will be made only in case of sickness, injury or serious emergency or crisis. If a majority of the house contests the eviction or ‘un-invitation’ of a house member, the decision will go to a vote.
 In the event of a vote, a 2/3 majority of the house is required to overturn the decision.
 
 ## Exceptions
