@@ -4,15 +4,15 @@
 See Meal Plan section of the house rules.
 
 ## House Jobs
-House members are expected to do a house job and do it well. The jobs are expected to take up to 1.5 hours a week. The house manager posts signup sheets with people's names ordered randomly.<sup>1</sup> Half way through the semester, another signup sheet goes up, with the names reversed. Permission has been granted to the house manager to produce a "shame list" of those members who have not done their house job for at least two weeks.
+House members are expected to do a house job and do it well. The jobs are expected to take up to 1.5 hours a week. The house manager posts signup sheets with people's names ordered randomly.<sup>1</sup> Halfway through the semester, another signup sheet goes up, with the names reversed. Permission has been granted to the house manager to produce a "shame list" of those members who have not done their house job for at least two weeks.
 
 ## HIPs
 It is required that each resident complete an eight-hour House Improvement Project per semester. The HIP must be completed before the room lottery in order to get the points credited (or special arrangements must be made with the house manager).
-If a HIP is not done for a semester (excluding exempt officers), 2.5 infractions will be issued. The Crammie can make up the HIP within a semester to remove the infractions from their record.<sup>2</sup>
+If a HIP is not done for a semester (excluding exempt officers), 2.5 infractions will be issued. The Crammie can make up the HIP within a semester to remove the infractions from their record.<sup>24</sup>
 
 ## Rooms and Keys
 Anyone on meal plan who does not live in the Cramm will be given the door code. Every Crammie, upon leaving, is expected to return any room keys. Otherwise, $20 per key will be taken out of the returned incidental fee. If the house manager decides that the lock must be changed, that cost will be deducted from the incidental fee as well.<sup>3</sup>
-Every Crammie, upon moving into their room is required to fill out a Room Inventory & Condition (RIC) form. Every Crammie, upon moving out of a room, is expected to return room keys to an officer and to arrange to have an officer conduct a brief inspection of the room to ensure the room is left in good order. Failure to fulfill responsibility to have this inspection conducted will result in a $200 fine.<sup>4</sup><sup>5</sup> Leaving a room trashed or with extensive damage as determined by the officer team (excluding any damage asserted by the resident in their RIC form) will result in a $40 fine. The fine for leaving a room trashed or with extensive damage and the fine for failing to conduct an inspection will be billed through Bursar.
+Every Crammie, upon moving into their room is required to fill out a Room Inventory & Condition (RIC) form.<sup>24</sup> Every Crammie, upon moving out of a room, is expected to return room keys to an officer and to arrange to have an officer conduct a brief inspection of the room to ensure the room is left in good order. Failure to fulfill responsibility to have this inspection conducted will result in a $200 fine.<sup>4</sup><sup>5</sup> Leaving a room trashed or with extensive damage as determined by the officer team (excluding any damage asserted by the resident in their RIC form) will result in a $40 fine. The fine for leaving a room trashed or with extensive damage and the fine for failing to conduct an inspection will be billed through Bursar.<sup>24</sup>
 
 ## House Cleanup
 House Cleanup occurs either the weekend before or the weekend after classes begin, from 8 am to whenever, usually no later than 6 pm. It is followed by a dinner. All house members must participate. Those who will be away must make special arrangements with the house manager.<sup>6</sup>
@@ -38,7 +38,7 @@ Every cooking group is expected to do late night for that day. Late night involv
 * Sweep and mop the floors
 
 ## Payment
-Housing charges cover everything room, utilities except phone, and meal plan.<sup>8</sup> For non-residents, the meal plan costs the same if they cook, and it costs extra—as determined by the stewards—if the non-resident chooses not to cook. Billing is done once a semester through the Cornell Bursar.<sup>9</sup> Summer residents must pay the upcoming months' rents before they live here and will be billed each month, in addition to having a $200 incidental fee with the house.<sup>10</sup> This incidental fee will be returned in full at the end of a member's residence at Von Cramm minus any charges incurred during their residence as outlined in the Constitution. Summer rent is determined by the following formula:
+Housing charges cover everything room, utilities except phone, and meal plan.<sup>8</sup> For non-residents, the meal plan costs the same if they cook, and it costs extra—as determined by the stewards—if the non-resident chooses not to cook. Billing is done once a semester through the Cornell Bursar.<sup>9</sup> Summer residents must pay the upcoming months' rents before they live here and will be billed each month, in addition to having a $200 incidental fee with the house.<sup>10</sup> This incidental fee will be returned in full at the end of a member's residence at Von Cramm minus any charges incurred during their residence as outlined in the Constitution.<sup>24</sup> Summer rent is determined by the following formula:
 (the current cost of living in a single for a semester) / (50-60) per week.<sup>11</sup> This is rate is for past, current, and future Crammies; summer rent for non-Crammies is this rate plus $20. Every house member is also required to pay a semesterly activity fee of $35.<sup>12</sup>
 
 ## Banquet
@@ -61,7 +61,7 @@ Points are awarded on the following basis:
 * One semester living in a triple room<sup>16</sup>: 15
 * Moving from one single to another single:   -25
 
-If there is no record of how many points a returning Crammie had, it is assumed that the person had 30 points per semester that the person lived here.   HIPs must be done before the room selection for the points to count toward the next semester (or special arrangements must be made with the house manager). HIPs must be proposed to and approved by House Managers. Satisfactory completion is determined by House Managers. Points will be awarded accordingly.<sup>17</sup>
+If there is no record of how many points a returning Crammie had, it is assumed that the person had 30 points per semester that the person lived here. HIPs must be done before the room selection for the points to count toward the next semester (or special arrangements must be made with the house manager). HIPs must be proposed to and approved by House Managers. Satisfactory completion is determined by House Managers. Points will be awarded accordingly.<sup>17</sup>
 
 ## Guestages
 It has generally been the policy that guests have been tolerated (or encouraged) for a week, after which they are expected to pay weekly at the same rate as anyone else, and cook and clean side by side with us. If the stay is long enough, permission should be sought. No squatter's rights have been granted to guests, although they can earn points. However, if the guest stays with someone who has a single, the person with the single doesn't earn points for living in a double.
@@ -73,7 +73,7 @@ An infraction is committed in the event that a house member does not complete on
 * Their weekly house chore
 * Cook group
 * Attend house meeting <sup>19</sup>
-* Any other offence deemed serious enough by the house officers.<sup>20</sup>
+* Any other offense deemed serious enough by the house officers.<sup>20</sup>
 
 If a house member commits three (3) infractions, they are not permitted to live at the Cramm the following semester. Summer and fall terms are viewed as different semesters under this rule.   If a house member commits five in one semester (5) infractions, their lease is terminated immediately. If a house member accumulates 7 or more infractions on their record during their entire time at Von Cramm (non-consecutive) they will not be invited back to live at the Cramm. In each situation, any refund is determined by Campus Life (see contract).
 
@@ -138,3 +138,4 @@ Any exception to the above duties on the part of a member must be approved by 2/
 * [21] Passed 05/02/2010
 * [22] Passed 03/12/2017
 * [23] Passed 05/13/2018
+* [24] Passed 04/28/2019 (implementation of incidental fee)
