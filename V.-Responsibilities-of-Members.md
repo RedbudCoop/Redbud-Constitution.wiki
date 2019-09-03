@@ -80,11 +80,14 @@ If a house member commits three (3) infractions, they are not permitted to live 
 In general, some form of warning is given before an infraction is written up against an individual as outlined below. Infractions are cumulative, regardless of what type. Officers should discuss whether an infraction has been committed for a given offense before officially filing the infraction against the individual in question.<sup>21</sup>
 
 The conditions for committing a house chore infraction are as follows (days can change but time between events should remain the same):
-1. House chores are due Sunday at midnight.
-2. Both house managers (HMs) check for completion of chores on Monday evening.
-3. HMs decide that a reasonable effort has not been made to complete the chore. In this case, HMs document the current progress of the chore in a detailed and understandable manner.
-4. HMs contact the person responsible for the chore, either verbally or with a written note, and informs them of what the person needs to do to complete the chore satisfactorily.
-5. The infraction occurs if the person does not complete the chore to the HMs’ satisfaction within 24 hours of contacting the member verbally or with a note, whichever comes first.
+1. House chores are due Sunday at midnight. Crammies must physically complete their chore and check it off on the chore check-off sheet in order for their chore to be considered complete.
+2. Crammies have 2 slip days per semester for chores. Crammies do not have to inform HMs when they are using a slip day. It will be assumed a slip day has been used if the chore is not complete by the deadline and no pre-arranged extensions have been given for the chore. Multiple slip days may be used on the same chore. HMs should give back a slip day if the chore was incomplete only due to forgetting to check off the chore.
+3. Both house managers (HMs) check for completion of chores on Monday evening.
+4. HMs decide that a reasonable effort has not been made to complete the chore. HMs must be able to document the current progress of the chore in a detailed and understandable manner if asked.
+5. HMs contact the person responsible for the chore with a written note and informs them that their chore has not been completed satisfactorily. Crammies can request that the HMs provide additional information about what they need to do to complete the chore satisfactorily.
+6. A half infraction occurs if the person does not complete the chore to the HMs’ satisfaction within 24 hours of contacting the member with a note or providing additional information about what the person needs to do to complete their chore satisfactorily, whichever comes last.
+7. An addition half infraction is given for each additional 24 hours the person does not complete the chore satisfactorily.<sup>25</sup>
+8. If the house member does not complete the chore by the next time the chore is due to be completed, the house member must work with the HMs to find an equivalent makeup task. Additional half infractions will continue to be given for each 24 hours the makeup task remains incomplete.<sup>25</sup>
 
 The conditions for committing a cook group infraction are outlined in the section titled Meal Plan. They are summarized as followed, but the other section is the full policy:
 1. External meal planners can receive infractions that impact their standing with the meal plan in the same way they impact house standing. Additionally at three infractions, the external meal planner does not receive house points for that semester.
@@ -94,11 +97,11 @@ The conditions for committing a cook group infraction are outlined in the sectio
 5. In the case of illness—both physical and mental—an infraction may not be awarded if a reasonable effort to find a sub is made. A reasonable effort is defined under the meal plan section.<sup>22</sup>
 
 The conditions for committing a house meeting infraction are as follows:
-1. If there is a reasonable conflict, an email must be sent to the secretary at least 48 hrs before the meeting
-2. Informing the secretary ahead of time warrants an Excused Absence (if conflict is deemed reasonable at the discretion of the secretary)
-3. Being more than 30 minutes late and/or leaving the meeting early, without appropriate notice, counts as an Unexcused Absence
-4. Acquiring two unexcused absences from house meetings is grounds for an infraction
-5. Additionally, more than two consecutive absence (excused or otherwise) is also grounds for an infraction.
+1. If there is a reasonable conflict, an email must be sent to the secretary at least 48 hrs before the meeting.
+2. Informing the secretary ahead of time warrants an Excused Absence (if conflict is deemed reasonable at the discretion of the secretary).
+3. Being more than 30 minutes late and/or leaving the meeting early, without appropriate notice, counts as an Unexcused Absence.
+4. Acquiring two unexcused absences from house meetings is grounds for an infraction.
+5. Additionally, three consecutive absences (excused or otherwise) is also grounds for an infraction. Every additional consecutive absence is grounds for another infraction.<sup>25</sup>
 
 Those who do not plan on living in Von Cramm the following semester but for whom the infraction system applies (including but not restricted to graduating house members, external meal plan members) will be responsible for a fee for each infraction, in addition to making up the cleaning/cooking, etc.  for which the infraction was given. House members agree in signing this constitution, and external meal plan members agree in their meal plan contract. The charges are as follows: {1st infraction $25, 2nd infraction $50, 3rd infraction $100}. Those who prefer may pay the charge through service hours at the rate of the current NYS working wage ($15.11 per hour 2018). The fee is due within four weeks of the date of the infraction for deposit into the checking account. The status of current house members is established by the occupancy sheet for the following semester, which is typically circulated at the first or second house meeting of the semester.<sup>23</sup>
 
@@ -139,3 +142,4 @@ Any exception to the above duties on the part of a member must be approved by 2/
 * [22] Passed 03/12/2017
 * [23] Passed 05/13/2018
 * [24] Passed 04/28/2019 (implementation of incidental fee)
+* [25] Passed 09/01/2019
