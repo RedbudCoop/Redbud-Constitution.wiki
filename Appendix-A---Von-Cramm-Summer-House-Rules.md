@@ -92,4 +92,4 @@ If any house member severely and repeatedly disobeys any of the house rules list
 ### Footnotes
 [1] Passed 09/2014
 [2] Passed 04/28/2019
-[3] Passed 10/15/2019
+[3] Passed 09/29/2019
