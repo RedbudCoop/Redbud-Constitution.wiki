@@ -15,9 +15,9 @@ Anyone on meal plan who does not live in the Cramm will be given the door code. 
 Every Crammie, upon moving into their room is required to fill out a Room Inventory & Condition (RIC) form.<sup>24</sup> Every Crammie, upon moving out of a room, is expected to return room keys to an officer and to arrange to have an officer conduct a brief inspection of the room to ensure the room is left in good order. Failure to fulfill responsibility to have this inspection conducted will result in a $200 fine.<sup>4</sup><sup>5</sup> Leaving a room trashed or with extensive damage as determined by the officer team (excluding any damage asserted by the resident in their RIC form) will result in a $40 fine. The fine for leaving a room trashed or with extensive damage and the fine for failing to conduct an inspection will be billed through Bursar.<sup>24</sup>
 
 ## House Cleanup
-House Cleanup occurs either the weekend before or the weekend after classes begin, from 8 am to whenever, usually no later than 6 pm, though it may go later, and members are expected to continue to participate.<sup>24</sup> It is followed by a dinner. All house members must participate. Those who will be away must make special arrangements with the house manager.<sup>6</sup>
+House Cleanup occurs either the weekend before or the weekend after classes begin, from 8 am to whenever, usually no later than 6 pm, though it may go later, and members are expected to continue to participate.<sup>24</sup> It is followed by a dinner. All house members must participate. Those who will be away must notify the house managers at least 48 hours in advance. Members who miss house cleanup must make arrangements to make up the work by the Saturday after house cleanup and complete the make-up work within 30 days.<sup>26</sup><sup>6</sup>
 
-If a person skips house cleanup at the beginning of an academic semester, they have one month to make up the work in an agreed upon way. Failure to do so will result in 3 infractions.<sup>24</sup>
+Failure to notify the house managers at least 48 hours in advance must make up the work for the number of hours that house cleanup takes plus 2 hours. Failure to make up the work entirely will result in 3 infractions.<sup>26</sup><sup>24</sup>
 
 ## Kitchen Sanitation and Etiquette
 * Don’t put meat in the compost
@@ -75,7 +75,16 @@ An infraction is committed in the event that a house member does not complete on
 * Attend house meeting <sup>19</sup>
 * Any other offense deemed serious enough by the house officers.<sup>20</sup>
 
-If a house member commits three (3) infractions, they are not permitted to live at the Cramm the following semester. Summer and fall terms are viewed as different semesters under this rule.   If a house member commits five in one semester (5) infractions, their lease is terminated immediately. If a house member accumulates 7 or more infractions on their record during their entire time at Von Cramm (non-consecutive) they will not be invited back to live at the Cramm. In each situation, any refund is determined by Campus Life (see contract).
+In the case that a house member commits three (3) infractions, a ⅔ majority of the house vote is taken at the house meeting following the issuing of the third infraction on whether the house member will be permitted to live at the Cramm the following semester. Summer and fall terms are viewed as different semesters under this rule.   If a house member commits five (5) infractions in one semester, a ⅔ majority of the house vote is taken at the house meeting following the issuing of the fifth infraction on whether or not their lease should be terminated immediately. If a house member accumulates 7 or more infractions on their record during their entire time at Von Cramm (non-consecutive), a ⅔ majority of the house vote is taken at the house meeting following the issuing of the third infraction on whether the house member will be permitted to live at the Cramm the following semester. In each situation, any refund is determined by Campus Life (see contract). When the house votes to remove someone in the case that they pose a threat to the mental or physical health of others, two-thirds of the house must agree that the individual poses a threat to the mental or physical health of others in the house, for reasons including but not limited to acts of hate speech, verbal harassment or aggression, and threats to emotional, physical, and social well-being. <sup>26</sup>
+
+If the house votes for the immediate termination of a house member’s lease, the house member must be given at least two weeks to move out of the Cramm and the Cramm must work to ensure Housing has been secured by the University for said individual. If said member poses a direct threat to safety, or exhibits dangerous behavior then the member shall be removed at the earliest possible date.<sup>26</26>
+
+If the house votes not to remove the house member according to the above guidelines, a vote to remove the house member may be taken for each additional full infraction that house member incurs in that semester. The consequences of additional votes may be raised in accordance with the above guidelines (i.e., if the house member first commits 3 infractions and a vote is taken as to whether to allow them to live at the Cramm next semester, but then accrues 2 additional infractions for a total of five infractions, a new vote may be taken on whether or not to terminate the house member’s lease immediately). 
+
+If house officers feel that the situation is severe enough such that it is pertinent to hold a vote on the removal of the house member prior to the next house meeting, they may host an electronic ⅔ house majority vote. In this case, the officers should publish a written document outlining the reasoning for each infraction issued alongside the electronic vote. The defendant may also publish together a written document outlining why they believe they should be able to continue living in the cooperative.
+
+A non-resident meal planner may be blocked from joining the meal plan in the future if they commit 3 infractions and two-thirds of the house vote in favor of the blocking. They may be removed from the meal plan immediately and permanently if they commit 5 infractions and two-thirds of the house vote in favor of the removal.<sup>26</sup>
+
 
 In general, some form of warning is given before an infraction is written up against an individual as outlined below. Infractions are cumulative, regardless of what type. Officers should discuss whether an infraction has been committed for a given offense before officially filing the infraction against the individual in question.<sup>21</sup>
 
@@ -143,3 +152,4 @@ Any exception to the above duties on the part of a member must be approved by 2/
 * [23] Passed 05/13/2018
 * [24] Passed 04/28/2019 (implementation of incidental fee)
 * [25] Passed 09/01/2019
+* [26] Passed 11/17/2019
