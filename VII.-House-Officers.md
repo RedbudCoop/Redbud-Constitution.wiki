@@ -89,12 +89,11 @@ Neither Von Cramm Cooperative, Inc. nor Von Cramm Hall can operate without suffi
 7. To present the budget to the membership for discussion
 8. To provide SMC with monthly reports of all financial transactions
 9. To act as liaison with SMC in preparing quarterly financial statements and annual taxes.
-10. To coordinate Von Cramm’s efforts to maintain charitable actions and donations, an effort established in 2011 generally called VC Cares.<sup>17</sup>
-11. To purchase house gift (see Section VII. “Gift    Account”).<sup>18</sup>
+10. To coordinate Von Cramm’s efforts to maintain charitable actions and donations through VC Cares, an effort established in 2011, and/or involvement in the Inter Cooperative Union (ICU). The House must vote on what the treasurer’s project should be at the beginning of each semester. The treasurer must coordinate with the SHOC to host the VC Cares event. Even if the Treasurer is part of the ICU, the house may vote for another house member to be an ICU Rep.<sup>17</sup>,<sup>29</sup>
+11. To purchase house gift (see Section VII. “Gift Account”).<sup>18</sup>
 See the Bylaws of Von Cramm, Inc and the Treasurer's Handbook by Jim Moss and Dave Burchfield for a more complete description of these duties.
 
-The compensation for the office of Treasurer includes no house job, no HIP, no cook group, and 1/4 off rent for a single room. The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer 
-cooks, their compensation should be increased to 1/3 off of rent for a single room.<sup>19</sup><sup>,</sup><sup>20</sup>
+The compensation for the office of Treasurer includes no house job, no HIP, no cook group, and 1/5 off rent for a single room. The treasurer must do a house chore.<sup>29</sup> The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>19</sup><sup>,</sup><sup>20</sup>,<sup>29</sup>
 
 ## Secretary
 The role of Secretary includes, but is not limited to, responsibility for:
@@ -110,9 +109,13 @@ See the Bylaws of Von Cramm, Inc for a more complete description of these duties
 
 Note: The Secretary should search out ways to record, consolidate and organize the written works of Von Cramm. This may include working with other officers to consolidate handbook materials, conglomerating stuff in the databases, or presenting information (newsletter or important meeting minutes) on our website. One area of overlap: The Secretary should work with the HM to ensure that a scrapbook is made (perhaps as a HIP) at least once a year.
 
-The compensation for the position of Secretary includes no house job, no cook group, no HIP, 1/6 off rent for a single room<sup>23</sup><sup>,</sup><sup>24</sup>. 
+The compensation for the position of Secretary includes no house job, no cook group, no HIP, 1/6 off rent for a single room. The secretary must do a chore.<sup>23</sup><sup>,</sup><sup>24</sup><sup>29</29>. 
 
 The Secretary is elected for a year.<sup>25</sup><sup>,</sup><sup>26</sup>
+
+## SHOC
+
+The compensation for the SHOC includes no HIP, no cook group, and 1/5 off rent for a single room, but must continue to do chores. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the SHOC is the first to be asked to cook. During semesters in which the SHOC cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>29</sup>
 
 ## Sustainability & Humanitarian Outreach Chair (SHOC)<sup>27</sup>
 
@@ -176,5 +179,5 @@ The Summer House Steward is responsible for overseeing Late Night and buying sta
 * [26] Passed 04/2011
 * [27] Position added 05/13/2018
 * [28] Passed 04/28/2019
-
+* [29] Passed 12/08/2019
 
