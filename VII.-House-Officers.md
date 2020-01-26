@@ -113,10 +113,6 @@ The compensation for the position of Secretary includes no house job, no cook gr
 
 The Secretary is elected for a year.<sup>25</sup><sup>,</sup><sup>26</sup>
 
-## SHOC
-
-The compensation for the SHOC includes no HIP, no cook group, and 1/5 off rent for a single room, but must continue to do chores. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the SHOC is the first to be asked to cook. During semesters in which the SHOC cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>29</sup>
-
 ## Sustainability & Humanitarian Outreach Chair (SHOC)<sup>27</sup>
 
 The role of the SHOC is to ensure Von Cramm works towards environmental sustainability and human equity by minimizing our own impact on the environment and using our resources to work with the greater Cornell, Ithaca, and human community to support and invest in efforts towards systemic change. 
@@ -141,7 +137,7 @@ Their responsibilities include, but are not limited to:
 6.  Working with House Managers on large projects to ensure that they are humanitarian and ecologically responsible efforts. 
 7.  Coordinating with Fun Team to host at least one education event per semester, such as a speaker or documentary screening, open to the greater Cornell community. 
 
-The SHOC is exempt from doing a HIP and does not need to participate in cook group, but must continue to do chores. If an officer must cook because the meal plan is not large enough to accommodate exceptions from cook groups, the SHOC will be the first asked to cook. 
+The compensation for the SHOC includes no HIP, no cook group, and 1/5 off rent for a single room, but must continue to do chores. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the SHOC is the first to be asked to cook. During semesters in which the SHOC cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>29</sup>
 
 ## Summer House Manager
 The Summer House Manager performs at least some functions of all officers present during the regular academic semester. These may include collecting summer rent and the activity fee, overseeing chores, and signing in new Crammies. The Summer HM pays no rent for summer. If there are two, each pays half rent.<sup>28</sup>
