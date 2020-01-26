@@ -109,7 +109,7 @@ See the Bylaws of Von Cramm, Inc for a more complete description of these duties
 
 Note: The Secretary should search out ways to record, consolidate and organize the written works of Von Cramm. This may include working with other officers to consolidate handbook materials, conglomerating stuff in the databases, or presenting information (newsletter or important meeting minutes) on our website. One area of overlap: The Secretary should work with the HM to ensure that a scrapbook is made (perhaps as a HIP) at least once a year.
 
-The compensation for the position of Secretary includes no house job, no cook group, no HIP, 1/6 off rent for a single room. The secretary must do a chore.<sup>23</sup><sup>,</sup><sup>24</sup><sup>29</29>. 
+The compensation for the position of Secretary includes no house job, no cook group, no HIP, 1/5 off rent for a single room. The secretary must do a chore.<sup>23</sup><sup>,</sup><sup>24</sup><sup>29</29>. 
 
 The Secretary is elected for a year.<sup>25</sup><sup>,</sup><sup>26</sup>
 
