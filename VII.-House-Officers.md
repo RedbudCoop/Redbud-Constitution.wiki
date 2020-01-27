@@ -93,13 +93,13 @@ Neither Von Cramm Cooperative, Inc. nor Von Cramm Hall can operate without suffi
 11. To purchase house gift (see Section VII. “Gift Account”).<sup>18</sup>
 See the Bylaws of Von Cramm, Inc and the Treasurer's Handbook by Jim Moss and Dave Burchfield for a more complete description of these duties.
 
-The compensation for the office of Treasurer includes no house job, no HIP, no cook group, and 1/5 off rent for a single room. The treasurer must do a house chore.<sup>29</sup> The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>19</sup><sup>,</sup><sup>20</sup>,<sup>29</sup>
+The compensation for the office of Treasurer includes no house job, no HIP, no cook group, and 1/5 off rent for a single room. The treasurer must do a house chore.<sup>29</sup> The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>19</sup><sup>,</sup>,<sup>20</sup>,<sup>29</sup>
 
 ## Secretary
 The role of Secretary includes, but is not limited to, responsibility for:
-1. Meeting Minutes: The Secretary is responsible for taking detailed minutes of house meetings and Board meetings, and typing and posting those minutes in the foyer within 24 hours after the end of the meeting.
-2. Notice of Board Meetings: The Secretary is responsible for giving all notices of Board of Directors meetings.
-3. House Rules: The Secretary is responsible for recording and incorporating any amendments to the House Rules.
+1. Meeting Minutes: The Secretary is responsible for taking detailed minutes of house meetings and Board meetings, if the secretary decides to attend the Board meetings, and typing and posting those minutes in the foyer within 24 hours after the end of the meeting.
+2. Notice of Board Meetings: The Secretary is responsible for giving all notices of Board of Directors meetings. The Secretary may hand over this responsibility to the President if the President and Secretary agree that the Secretary will not be involved in the meeting, depending on the level of officer involvement needed for the particular board meeting.<sup>30</sup>
+3. House Rules: The Secretary is responsible for recording and incorporating any amendments to the House Rules within 1 week of their adoption.
 4. Alumni Database: The Secretary is responsible for seeing that the alumni database is updated every semester in accordance with the procedures in the Secretary's Handbook.
 5. Newsletter: The Secretary is responsible for writing and publishing at least one newsletter each semester and making certain the newsletter is emailed to each alumnus in the database. It may be necessary for the Secretary        to recruit a member for assistance, as this works well as the member's HIP.
 6. Alumni Notification of Banquet: The Secretary must complete alumni notification of the banquet at least one month before the banquet. Notification can be accomplished through the newsletter.
@@ -176,4 +176,5 @@ The Summer House Steward is responsible for overseeing Late Night and buying sta
 * [27] Position added 05/13/2018
 * [28] Passed 04/28/2019
 * [29] Passed 12/08/2019
+* [30] Passed 1/26/2020
 
