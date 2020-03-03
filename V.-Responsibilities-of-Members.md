@@ -7,7 +7,7 @@ See Meal Plan section of the house rules.
 House members are expected to do a house job and do it well. The jobs are expected to take up to 1.5 hours a week. The house manager posts signup sheets with people's names ordered randomly.<sup>1</sup> Halfway through the semester, another signup sheet goes up, with the names reversed. Permission has been granted to the house manager to produce a "shame list" of those members who have not done their house job for at least two weeks.
 
 ## HIPs
-It is required that each resident complete an eight-hour House Improvement Project per semester. The HIP must be completed before the room lottery in order to get the points credited (or special arrangements must be made with the house manager).
+It is required that each resident complete an eight-hour House Improvement Project per semester by 7 days after the last day of exams.<sup>27</sup> 
 If a HIP is not done for a semester (excluding exempt officers), 2.5 infractions will be issued. The Crammie can make up the HIP within a semester to remove the infractions from their record.<sup>24</sup>
 
 ## Rooms and Keys
@@ -55,11 +55,11 @@ House members must attend every house meeting. If two house meetings in a row ar
 
 ## Points
 Points are awarded on the following basis:
-* Living in the Cramm, and fulfilling responsibilities: 15 One semester House Improvement Project: 10
+* Living in the Cramm, and fulfilling responsibilities<sup>27</sup>: 25 
 * One semester on meal plan only<sup>15</sup>: 10 
 * One semester living in a double room: 10
 * One semester living in a triple room<sup>16</sup>: 15
-* Moving from one single to another single:   -25
+* Moving from one single to another single: -25
 
 If there is no record of how many points a returning Crammie had, it is assumed that the person had 30 points per semester that the person lived here. HIPs must be done before the room selection for the points to count toward the next semester (or special arrangements must be made with the house manager). HIPs must be proposed to and approved by House Managers. Satisfactory completion is determined by House Managers. Points will be awarded accordingly.<sup>17</sup>
 
@@ -153,3 +153,4 @@ Any exception to the above duties on the part of a member must be approved by 2/
 * [24] Passed 04/28/2019 (implementation of incidental fee)
 * [25] Passed 09/01/2019
 * [26] Passed 11/17/2019
+* [27] Passed 03/01/2020
