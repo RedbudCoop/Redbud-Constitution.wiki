@@ -1,7 +1,7 @@
 
 
 # **Von Cramm Constitution - Table of Contents** 
-[Proposed and Passed March 2006] [Amended 21 February 2021]
+[Proposed and Passed March 2006] [Amended 22 March 2021]
 
 **[I. Rationale](https://github.com/Von-Cramm/VC-Constitution/wiki/I.-Rationale)**
 
