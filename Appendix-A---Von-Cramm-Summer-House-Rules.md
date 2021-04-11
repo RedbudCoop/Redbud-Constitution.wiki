@@ -3,7 +3,7 @@
 
 ## Rationale
 
-These House Rules outline policies and guidelines for behavior for summer house members in hopes of protecting their well-being, preventing conflict, and aiding in conflict resolution. Most of these rules are abridged and adapted from Von Cramm’s constitution to better apply to the summer living situation for members who may or may not be Crammies. Extra policies have been added that reflect foreseen or past issues particular to the summer.
+These House Rules outline policies and guidelines for behavior for summer house members in hopes of protecting their well-being, preventing conflict, and aiding in conflict resolution. Most of these rules are abridged and adapted from Von Cramm’s constitution to better apply to the summer living situation for members who may or may not be house members<sup>4</sup>. Extra policies have been added that reflect foreseen or past issues particular to the summer.
 
 
 ## Occupancy Period
@@ -29,7 +29,7 @@ House members are expected to complete a weekly late night. Late night is a nigh
 ### House Meetings
 House Meetings take place every two weeks on Sundays. They last from 6 pm to about 7 pm, though they may go over, and members are expected to remain. See section VI for house meeting conduct.
 
-House members must attend every house meeting.  If a house member must miss a house meeting, they must inform the Summer HM(s) of this at least 48 hours before the meeting. 
+House members must attend every house meeting.  If a house member must miss a house meeting, they must inform the Summer HM(s) of this at least 48 hours before the meeting.
 
 ### Check-Out and Keys
 Every house member upon moving out of their room is expected to arrange to return their keys and have a summer HM conduct a brief inspection of the room to ensure that it is left in good order. Failure to fulfill this inspection will result in an automatic $50 fine taken out of the security deposit. Abandoned property may be given away or thrown out. This is not required of Crammies staying in their rooms for the fall. There is a $40 deposit charge for leaving a   room messy. If keys are not returned there will be a $20 per key deposit charge. If the house manager decides that the lock must be changed, that cost will be deducted from the security deposit as well.
@@ -90,6 +90,7 @@ An infraction of responsibilities happens when a member does not complete their 
 If any house member severely and repeatedly disobeys any of the house rules listed here, after being warned, they could be asked to leave.
 
 ### Footnotes
-[1] Passed 09/2014
-[2] Passed 04/28/2019
-[3] Passed 09/29/2019
+* [1] Passed 09/2014
+* [2] Passed 04/28/2019
+* [3] Passed 09/29/2019
+* [4] Passed 04/05/2021
