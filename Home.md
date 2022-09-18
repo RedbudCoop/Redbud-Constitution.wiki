@@ -1,7 +1,10 @@
 
 
-# **Redbud Constitution - Table of Contents** 
+# **Redbud<sup>1</sup> Constitution - Table of Contents** 
 [Proposed and Passed March 2006] [Amended 01 November 2021]
+
+### Footnotes
+* [1] Passed 09/11/2022. Updated all references to the cooperative and building in the constitution.
 
 **[I. Rationale](https://github.com/Von-Cramm/VC-Constitution/wiki/I.-Rationale)**
 
