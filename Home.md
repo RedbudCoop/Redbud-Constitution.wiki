@@ -1,13 +1,13 @@
 
 
-# **Von Cramm Constitution - Table of Contents** 
+# **Redbud Constitution - Table of Contents** 
 [Proposed and Passed March 2006] [Amended 01 November 2021]
 
 **[I. Rationale](https://github.com/Von-Cramm/VC-Constitution/wiki/I.-Rationale)**
 
 **[II. Membership](https://github.com/Von-Cramm/VC-Constitution/wiki/II.-Membership)**
 * The Selection Process
-* Admission to the Cramm
+* Admission to Redbud
 * Summer 
 
 **[III. House Provisions](https://github.com/Von-Cramm/VC-Constitution/wiki/III.-House-Provisions)**
@@ -60,7 +60,7 @@
 **[VIII. House Funds](https://github.com/Von-Cramm/VC-Constitution/wiki/VIII.-House-Funds)**
 * Checking Account
 * Gift Account
-* VC Cares
+* RB Cares
 
 **[IX. Miscellaneous](https://github.com/Von-Cramm/VC-Constitution/wiki/IX.-Miscellaneous)**
 * Pool Table
