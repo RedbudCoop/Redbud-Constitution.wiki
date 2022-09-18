@@ -1,4 +1,4 @@
-**Von Cramm Constitution** 
+**Redbud Constitution** 
 
 **[Home](https://github.com/Von-Cramm/VC-Constitution/wiki)**
 
@@ -6,7 +6,7 @@
 
 **[II. Membership](https://github.com/Von-Cramm/VC-Constitution/wiki/II.-Membership)**
 * The Selection Process
-* Admission to the Cramm
+* Admission to Redbud
 * Summer 
 
 **[III. House Provisions](https://github.com/Von-Cramm/VC-Constitution/wiki/III.-House-Provisions)**
