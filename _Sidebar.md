@@ -59,7 +59,7 @@
 **[VIII. House Funds](https://github.com/Von-Cramm/VC-Constitution/wiki/VIII.-House-Funds)**
 * Checking Account
 * Gift Account
-* VC Cares
+* RB Cares
 
 **[IX. Miscellaneous](https://github.com/Von-Cramm/VC-Constitution/wiki/IX.-Miscellaneous)**
 * Pool Table
