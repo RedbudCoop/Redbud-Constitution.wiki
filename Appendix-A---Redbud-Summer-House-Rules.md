@@ -1,9 +1,9 @@
-# Appendix A – Von Cramm Summer House Rules
+# Appendix A – Redbud Summer House Rules
 [created April 15, 2010] [Proposed and Passed May 2010]
 
 ## Rationale
 
-These House Rules outline policies and guidelines for behavior for summer house members in hopes of protecting their well-being, preventing conflict, and aiding in conflict resolution. Most of these rules are abridged and adapted from Von Cramm’s constitution to better apply to the summer living situation for members who may or may not be house members<sup>4</sup>. Extra policies have been added that reflect foreseen or past issues particular to the summer.
+These House Rules outline policies and guidelines for behavior for summer house members in hopes of protecting their well-being, preventing conflict, and aiding in conflict resolution. Most of these rules are abridged and adapted from Redbud’s constitution to better apply to the summer living situation for members who may or may not be house members<sup>4</sup>. Extra policies have been added that reflect foreseen or past issues particular to the summer.
 
 
 ## Occupancy Period
@@ -15,7 +15,7 @@ Summer residents may stay longer in certain cases depending on when fall residen
 
 ## Payment
 
-Housing charges cover room, utilities, laundry, staple meal plan and use of common spaces. To officially reserve a room, members who have not already paid Von Cramm’s security deposit must pay the $100 fee and all members must sign a contract. Every house member must pay an activity fee of $2 \* (weeks living at Von Cramm for the summer).<sup>2</sup> Payment for your security deposit and activity fee is due in full before moving into a room (unless other arrangements have been agreed upon with the summer HM). Housing charges may be paid fully in advance or on a weekly basis in advance of each coming week.<sup>2</sup>
+Housing charges cover room, utilities, laundry, staple meal plan and use of common spaces. To officially reserve a room, members who have not already paid Redbud’s security deposit must pay the $100 fee and all members must sign a contract. Every house member must pay an activity fee of $2 \* (weeks living at Von Cramm Hall for the summer).<sup>2</sup> Payment for your security deposit and activity fee is due in full before moving into a room (unless other arrangements have been agreed upon with the summer HM). Housing charges may be paid fully in advance or on a weekly basis in advance of each coming week.<sup>2</sup>
 
 
 ## Responsibilities
@@ -45,7 +45,7 @@ House managers and emergency personnel reserve the right to enter your room with
 Members that have a guest over for more than 2 days (more than a weekend) should email the house to let them know. Guests staying for 7 or more consecutive days must pay rent and fulfill house responsibilities including late night and chores. Members should also email the house if they plan on having more than 3-4 guests over at any time out of courtesy. Any damage done by a guest will be repaired with money from the host’s security deposit.
 
 ### Social Gatherings
-Any event held at Von Cramm with a proposed attendance of greater than 10 people must be approved by the house via a house meeting vote. Events held at Von Cramm must be open to all house residents. House members can request to use house activity fee funds for their event. House members must propose their event and, if requesting house activity fee funds, a budget to the Summer HM(s) at least 24 hours prior to the house meeting before their proposed event date.  An event which requests house activity fee funds is subject to a special vote (see Section VI). Any other events are subject to a majority vote (see Section VI).<sup>2</sup>
+Any event held at Von Cramm Hall with a proposed attendance of greater than 10 people must be approved by the house via a house meeting vote. Events held at Von Cramm Hall must be open to all house residents. House members can request to use house activity fee funds for their event. House members must propose their event and, if requesting house activity fee funds, a budget to the Summer HM(s) at least 24 hours prior to the house meeting before their proposed event date.  An event which requests house activity fee funds is subject to a special vote (see Section VI). Any other events are subject to a majority vote (see Section VI).<sup>2</sup>
 
 ### Kitchen Sanitation and Etiquette
 * Label all leftovers with your name and the date
@@ -81,11 +81,11 @@ Exterior doors to the house should not be propped open at any time unless a memb
 
 ### Personal Property
 
-Members should feel safe in the house, but ultimately individual members are responsible for maintaining the security of their room and possessions. Von Cramm cannot be held liable for theft or damages.
+Members should feel safe in the house, but ultimately individual members are responsible for maintaining the security of their room and possessions. Von Cramm Hall cannot be held liable for theft or damages.
 
 ## Infraction of Rules
 
-An infraction of responsibilities happens when a member does not complete their chore or Late Night to satisfaction, and does not make up for it in some way agreed upon way with a summer HM or steward within 24 hours of notification (extenuating circumstances not counted). An infraction of responsibilities also occurs when a house member does not attend house meeting without notifying the Summer HM(s) at least 48 hours in advance.<sup>2</sup> When 3 infractions occur, the member will likely not be invited back to Von Cramm in the future (the following fall semester excluded). When 5 infractions occur, that member is asked to leave. Infractions are set to zero at the beginning of every semester, counting the summer and fall as one semester.
+An infraction of responsibilities happens when a member does not complete their chore or Late Night to satisfaction, and does not make up for it in some way agreed upon way with a summer HM or steward within 24 hours of notification (extenuating circumstances not counted). An infraction of responsibilities also occurs when a house member does not attend house meeting without notifying the Summer HM(s) at least 48 hours in advance.<sup>2</sup> When 3 infractions occur, the member will likely not be invited back to Von Cramm Hall in the future (the following fall semester excluded). When 5 infractions occur, that member is asked to leave. Infractions are set to zero at the beginning of every semester, counting the summer and fall as one semester.
 
 If any house member severely and repeatedly disobeys any of the house rules listed here, after being warned, they could be asked to leave.
 
