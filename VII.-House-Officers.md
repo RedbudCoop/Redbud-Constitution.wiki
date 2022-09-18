@@ -1,6 +1,6 @@
 # House Officers<sup>1</sup>
 
-The following section contains an explicit enumeration of Von Cramm officer obligations, with the intent to present a succinct description of responsibilities to aid new officers and, more importantly, to clear up any misunderstandings that may arise among officers as to who does what. This listing is not meant to be a substitute for a good officer handbook.
+The following section contains an explicit enumeration of Redbud officer obligations, with the intent to present a succinct description of responsibilities to aid new officers and, more importantly, to clear up any misunderstandings that may arise among officers as to who does what. This listing is not meant to be a substitute for a good officer handbook.
 
 ## House Officer Review<sup>2</sup>
 Any current member can call a vote of confidence at any house meeting to review performance of a House Officer. If the vote passes under the ‘special’ vote procedure, each responsibility listed in the house rules are voted on in a line item format for non-satisfactory completion and must be passed by ‘special’ vote. House Officer monetary compensation shall be reduced proportionately to unsatisfactory completed tasks.
@@ -22,11 +22,11 @@ They are expected to organize at least one large social event every two weeks an
 In return they are exempt from HIP and chores for the semester.  In the case of low house occupancy, they may be required to fulfill half or a full chore.<sup>33</sup>  In the event that Fun Team does not fulfill their responsibilities, they will be expected to complete a HIP, or experience the consequences of a normal house member who does not complete a HIP.  Fun Team is also required to deliver a brief (5-10 minutes including discussion) status report at the weekly officer meeting.<sup>4</sup>
 
 ## President
-The President is the leader of the house, and determines the direction that Von Cramm heads during his/her term. This includes, but is not limited to:
+The President is the leader of the house, and determines the direction that Redbud heads during his/her term. This includes, but is not limited to:
 1. Chairing House Meetings: The President is responsible for planning, announcing, and running the meetings. They also must plan officer meetings and coordinate officer activities. The President serves as the "glue" which bonds the officers together.
 2. New Members: The President oversees the house members<sup>31</sup> running Mosey and their operations, and this relationship should involve healthy collaboration. The President is ultimately responsible for seeing that the house has a full contingency of resident members.
 3. Contracts and House Rules: The President is responsible for handing out contracts to new and current members, for collecting the contracts, and maintaining a file of signed contracts. The President is also responsible for distributing a copy of the House Rules to all residents and those on external meal plan, and to collect and maintain a file of House Rule Affirmation pages from those people. The President should also make the House Rules available to potential new residents for review.
-4. Liaison: The President serves as the representative of Von Cramm in all dealings with Cornell University (excluding financial matters and House Manager Activities), the police, and extramural groups such as an Inter-Cooperative Union (ICU). The president is always defined as a member of the Von Cramm Board of Directors and is the organic link between the house and its board.
+4. Liaison: The President serves as the representative of Redbud in all dealings with Cornell University (excluding financial matters and House Manager Activities), the police, and extramural groups such as an Inter-Cooperative Union (ICU). The president is always defined as a member of the Redbud Board of Directors and is the organic link between the house and its board.
 5. Secret Baron: The President is encouraged for overseeing Secret Baron, which is a gift exchange between the house members. This includes signing up interested members, and assigning Secret Barons among them, in time to run the event the last week of classes.
 6. Special Events: The President is responsible for overseeing the special events of the house such as community service projects, ICC activities, and other special house activities. This excludes the house social, which the Fun Team runs. The VC President is responsible for coordinating biannual co-operative events.<sup>5</sup>  The VC President is responsible for organizing a mandatory Consent-Ed workshop at the beginning of the semester.<sup>6</sup> 
 7. Cooking: The President may be asked to cook in case there are not enough people (less than three per day) to fill out all cooking groups. If this happens, the secretary, the president, and the house managers should take turns each week to fill out that open spot<sup>7</sup>. House officers, however, should never cook on Sundays since it conflicts with the officer’s meeting. Note that this does not mean that the house officers have to fill out a position in case someone misses his/her cooking group. All cooking groups are responsible for their own assigned days. The President is responsible for house administration and representation. <sup>8</sup>
@@ -43,7 +43,7 @@ The role of House Managers (HMs) is to ensure that Von Cramm Hall is maintained 
 2. House Jobs: The HMs are responsible for ensuring that every non-officer member of the House has a house job and that those jobs are accomplished weekly, and nag slackers to get them done ASAP. They also have the right to post a list of "bad house members<sup>31</sup>" (i.e. those who didn't do their house job).
 3. House Improvement Projects (HIPs): The HMs are responsible for ensuring that each non-officer member has an HM-approved HIP for the semester. Each member is responsible for purchasing the necessary supplies, initiating the HIP, and providing the Treasurer with receipts. HMs are responsible for providing the Treasurer with a list of those people who did not do the HIP, so that $50 can be subtracted from their deposit, as dictated in the House Rules.
 4. Repairs and Maintenance: HMs are responsible for all repair and maintenance of the House. Jobs that they are unable to accomplish themselves must be done by the University or by private contractors, but the responsibility for seeing that they are accomplished resides with the HMs.
-5. Key Control: HMs must ensure that the house key inventory is sufficient and maintained in a secure manner. They are responsible for ensuring that every member has a room key, and that those keys are returned when the member ceases to be a resident of Von Cramm. They are the only persons with authority to handle master keys unless in extenuating circumstances.
+5. Key Control: HMs must ensure that the house key inventory is sufficient and maintained in a secure manner. They are responsible for ensuring that every member has a room key, and that those keys are returned when the member ceases to be a resident of Von Cramm Hall. They are the only persons with authority to handle master keys unless in extenuating circumstances.
 6. Room Assignments: HMs are responsible for ensuring that room assignments are administered in accordance with the House Rules, and that any check-in or check-out procedures are followed.
 7. House Points: HMs keep accurate records of all members' house points.
 8. Deposit charges: HMs keep accurate records of all charges against a person’s deposit, such as damages, failure to complete HIPs, or fines. They are responsible for transmitting this information to the Treasurer at the end of the semester.
@@ -76,20 +76,20 @@ The Stewards are responsible for filling house members' and meal planners'<sup>3
 See the Bylaws of Von Cramm, Inc for a more complete description of these duties. The compensation for the two stewards includes no house job, no cooking, no HIP, and 3/4 off rent for a single room<sup>15</sup>. Stewards are elected for a year.<sup>16</sup>
 
 ## Treasurer
-Neither Von Cramm Cooperative, Inc. nor Von Cramm Hall can operate without sufficient funds. Making sure those funds are available and are used wisely is chiefly the responsibility of the Treasurer of Von Cramm. It is a responsibility not to be taken lightly. The duties of Treasurer of Von Cramm are primarily:
+Neither Redbud Cooperative, Inc. nor Von Cramm Hall can operate without sufficient funds. Making sure those funds are available and are used wisely is chiefly the responsibility of the Treasurer of Redbud. It is a responsibility not to be taken lightly. The duties of Treasurer of Redbud are primarily:
 1. To assure the smooth financial operation of the House
-2. To monitor and pay all legitimate bills owed by Von Cramm
+2. To monitor and pay all legitimate bills owed by Redbud
 3. To act as liaison with Cornell University's Campus Life office in
 *  Establishing rents
 *  Billing residents through the University Bursar system, and
 *  Collecting funds from Campus Life
-4. To maintain accurate records of all income and expenses of Von Cramm
+4. To maintain accurate records of all income and expenses of Redbud
 5. To prepare biannual financial reports for the Board of Directors
 6. To calculate rent requirements and prepare the next year’s budget by late November
 7. To present the budget to the membership for discussion
 8. To provide SMC with monthly reports of all financial transactions
 9. To act as liaison with SMC in preparing quarterly financial statements and annual taxes.
-10. To coordinate Von Cramm’s efforts to maintain charitable actions and donations through VC Cares, an effort established in 2011, and/or involvement in the Inter Cooperative Union (ICU). The House must vote on what the treasurer’s project should be at the beginning of each semester. The treasurer must coordinate with the SHOC to host the VC Cares event. Even if the Treasurer is part of the ICU, the house may vote for another house member to be an ICU Rep.<sup>17</sup>,<sup>29</sup>
+10. To coordinate Redbud’s efforts to maintain charitable actions and donations through VC Cares, an effort established in 2011, and/or involvement in the Inter Cooperative Union (ICU). The House must vote on what the treasurer’s project should be at the beginning of each semester. The treasurer must coordinate with the SHOC to host the VC Cares event. Even if the Treasurer is part of the ICU, the house may vote for another house member to be an ICU Rep.<sup>17</sup>,<sup>29</sup>
 11. To purchase house gift (see Section VII. “Gift Account”).<sup>18</sup>
 See the Bylaws of Von Cramm, Inc and the Treasurer's Handbook by Jim Moss and Dave Burchfield for a more complete description of these duties.
 
@@ -107,7 +107,7 @@ The role of Secretary includes, but is not limited to, responsibility for:
 
 See the Bylaws of Von Cramm, Inc for a more complete description of these duties.
 
-Note: The Secretary should search out ways to record, consolidate and organize the written works of Von Cramm. This may include working with other officers to consolidate handbook materials, conglomerating stuff in the databases, or presenting information (newsletter or important meeting minutes) on our website. One area of overlap: The Secretary should work with the HM to ensure that a scrapbook is made (perhaps as a HIP) at least once a year.
+Note: The Secretary should search out ways to record, consolidate and organize the written works of Redbud. This may include working with other officers to consolidate handbook materials, conglomerating stuff in the databases, or presenting information (newsletter or important meeting minutes) on our website. One area of overlap: The Secretary should work with the HM to ensure that a scrapbook is made (perhaps as a HIP) at least once a year.
 
 The compensation for the position of Secretary includes no cook group, no HIP, 1/5 off rent for a single room.<sup>35</sup> The secretary must do a chore.<sup>23</sup><sup>,</sup><sup>24</sup><sup>,</sup><sup>29</sup>
 
@@ -115,24 +115,24 @@ The Secretary is elected for a year.<sup>25</sup><sup>,</sup><sup>26</sup>
 
 ## Sustainability & Humanitarian Outreach Chair (SHOC)<sup>27</sup>
 
-The role of the SHOC is to ensure Von Cramm works towards environmental sustainability and human equity by minimizing our own impact on the environment and using our resources to work with the greater Cornell, Ithaca, and human community to support and invest in efforts towards systemic change. 
+The role of the SHOC is to ensure Redbud works towards environmental sustainability and human equity by minimizing our own impact on the environment and using our resources to work with the greater Cornell, Ithaca, and human community to support and invest in efforts towards systemic change. 
 
 The word humanitarian in this context is used to emphasize that our environmental efforts must go hand in hand with improving people’s lives, and that it is imperative to act with both sustaining Earth and the human community in mind.
 
-This position has a dynamic role in how it interacts with the co-op, Cornell and Ithaca communities and looks both inwards and outwards. Both the description and goals are intentionally not deliverable-based in order to give the SHOC the ability to shape and improve the duties of the position using their own critical-thinking skills and experience, and the position was conceived as an effort to investigate and expand how Von Cramm can best minimize its impact and leverage its resources and money for environmental and humanitarian goals.
+This position has a dynamic role in how it interacts with the co-op, Cornell and Ithaca communities and looks both inwards and outwards. Both the description and goals are intentionally not deliverable-based in order to give the SHOC the ability to shape and improve the duties of the position using their own critical-thinking skills and experience, and the position was conceived as an effort to investigate and expand how Redbud can best minimize its impact and leverage its resources and money for environmental and humanitarian goals.
 
 The SHOC is a house member elected by the house at the beginning (first house meeting) of each semester to serve a term of one semester. They must be a returning house member. They are responsible for weekly communication with all officers at officer meetings, and biweekly communication of their ideas and actions at house meetings. This transparent and consistent communication is key to the position. Regularly consulting the house with ideas and research before, during, and after acting on them is a critical part of this communication; actively and consistently incorporating house member feedback is an expectation. 
 
 Their responsibilities include, but are not limited to: 
 1.  Pursuing efforts to reduce resource consumption and waste production
-2.  Using Von Cramm’s resources in order to support environmental and humanitarian efforts in alignment with the stated values of our house 
+2.  Using Redbud’s resources in order to support environmental and humanitarian efforts in alignment with the stated values of our house 
 3.  Overseeing compost, recycling, and other waste streams.
 * Taking care of the compost pile.
 * Taking care of bottle return. 
 * Being fully aware of where our waste goes, what is being wasted, and working on how to minimize our waste in  humanitarian and environmentally sound ways.
 4.  Documenting and informing the house about their research and the progress of their efforts on a monthly basis.
 * Delivering a presentation at every other house meeting.
-* Creating a comprehensive document on what actions they have taken and when, and on their ideas and other proposed ideas to be stored on the public Google Drive andor github and accessible to house members and future holders of the position
+* Creating a comprehensive document on what actions they have taken and when, and on their ideas and other proposed ideas to be stored on the public Google Drive and/or github and accessible to house members and future holders of the position
 5.  Working with officer team to ensure that house purchases and decisions are durable and ecologically responsible. This includes but is not limited to: food, cleaning supplies, household supplies, furniture purchases, large equipment purchases, etc.
 6.  Working with House Managers on large projects to ensure that they are humanitarian and ecologically responsible efforts. 
 7.  Coordinating with Fun Team to host at least one education event per semester, such as a speaker or documentary screening, open to the greater Cornell community. 
