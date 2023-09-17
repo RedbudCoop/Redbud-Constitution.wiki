@@ -89,8 +89,7 @@ Neither Redbud Cooperative, Inc. nor Von Cramm Hall can operate without sufficie
 7. To present the budget to the membership for discussion
 8. ~~To provide SMC with monthly reports of all financial transactions~~ To keep record of and pay monthly SMC bills<sup>44</sup>
 9. To act as liaison with SMC in preparing quarterly financial statements and annual taxes.
-10. To coordinate Redbud’s efforts to maintain charitable actions and donations through RB Cares, an effort established in 2011, and/or involvement in the Inter Cooperative Union (ICU). The House must vote on what the treasurer’s project should be at the beginning of each semester. The treasurer must coordinate with the SHOC to host the RB Cares event. Even if the Treasurer is part of the ICU, the house may vote for another house member to be an ICU Rep.<sup>17</sup>,<sup>29</sup>
-11. To purchase house gift (see Section VII. “Gift Account”).<sup>18</sup>
+10. To purchase house gift (see Section VII. “Gift Account”).<sup>18</sup>
 See the Bylaws of Von Cramm, Inc and the Treasurer's Handbook by Jim Moss and Dave Burchfield for a more complete description of these duties.
 
 The compensation for the office of Treasurer includes no HIP, no cook group, and 1/5 off rent for a single room.<sup>34</sup> The treasurer must do a house chore.<sup>29</sup> The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>19</sup><sup>,</sup><sup>20</sup>,<sup>29</sup>
@@ -137,6 +136,7 @@ Their responsibilities include, but are not limited to:
 5.  Working with officer team to ensure that house purchases and decisions are durable and ecologically responsible. This includes but is not limited to: food, cleaning supplies, household supplies, furniture purchases, large equipment purchases, etc.
 6.  Working with House Managers on large projects to ensure that they are humanitarian and ecologically responsible efforts. 
 7.  Coordinating with Fun Team to host at least one education event per semester, such as a speaker or documentary screening, open to the greater Cornell community. 
+8. Coordinating Redbud's efforts to maintain charitable actions and donations through RB Cares, an effort established in 2011. It is the SHOC's responsibility to ensure that some charitable effort is made each semester. This counts as one of the SHOC's 3-4 projects.<sup>17</sup>,<sup>29</sup>,<sup>45</sup>
 
 The compensation for the SHOC includes no HIP, no cook group, and 1/5 off rent for a single room, but must continue to do chores. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the SHOC is the first to be asked to cook. During semesters in which the SHOC cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>29</sup>
 
@@ -192,3 +192,4 @@ The Summer House Steward is responsible for overseeing Late Night and buying sta
 * [42] Passed 09/11/2022
 * [43] Amended 08/27/2023
 * [44] Amended 08/27/2023
+* [45] Amended 2022
