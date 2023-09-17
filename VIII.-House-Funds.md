@@ -16,7 +16,7 @@ Up to $500 from the Gift Account may be spent each semester on a house gift. Hou
 ## RB Cares
 Each semester, up to $200 should be set aside for use for a RB Cares event. Money can be used to reimburse associated expenses for house-members who choose to head the RB Cares project for the semester. Like a house gift, the RB Cares budget is first come, first served. 
 
-Any house member can propose at any time in a semester to run a RB Cares event, but the Treasurer is still responsible for reminding and encouraging people to plan a RB Cares event (which can be done as HIP). To hold a RB Cares event, a house-member must bring up the idea at house meeting. The house-member should propose what the RB Cares event should be, and what organization, movement, or group it should be for. The house will then vote by majority with abstentions if they support the RB Cares event and proposed beneficiary organization. 
+Any house member can propose at any time in a semester to run an RB Cares event (which can be done as HIP), but ultimately the SHOC is responsible for RB Cares. To hold an RB Cares event, a house-member must bring up the idea at house meeting. The house-member should propose what the RB Cares event should be, and what organization, movement, or group it should be for. The house will then vote by majority with abstentions if they support the RB Cares event and proposed beneficiary organization.<sup>3</sup>
 
 If the house-member has multiple options for organizations, a range vote should be held. In the event that the proposed combination of RB Cares event and beneficiary organization is denied, another house-member may propose the same RB Cares event for a different beneficiary organization. 
 
@@ -26,4 +26,5 @@ If in a semester there is no RB Cares event and/or no necessary RB Cares reimbur
 ### Footnotes
 * [1] Passed 03/2014
 * [2] Passed 03/2016
+* [3] Amended 2022
 
