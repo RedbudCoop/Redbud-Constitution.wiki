@@ -84,10 +84,10 @@ Neither Redbud Cooperative, Inc. nor Von Cramm Hall can operate without sufficie
 *  Billing residents through the University Bursar system, and
 *  Collecting funds from Campus Life
 4. To maintain accurate records of all income and expenses of Redbud
-5. To prepare biannual financial reports for the Board of Directors
+5. ~~To prepare biannual financial reports for the Board of Directors~~ To keep detailed financial records available to Officers to view<sup>43</sup>
 6. To calculate rent requirements and prepare the next year’s budget by late November
 7. To present the budget to the membership for discussion
-8. To provide SMC with monthly reports of all financial transactions
+8. ~~To provide SMC with monthly reports of all financial transactions~~ To keep record of and pay monthly SMC bills<sup>44</sup>
 9. To act as liaison with SMC in preparing quarterly financial statements and annual taxes.
 10. To coordinate Redbud’s efforts to maintain charitable actions and donations through RB Cares, an effort established in 2011, and/or involvement in the Inter Cooperative Union (ICU). The House must vote on what the treasurer’s project should be at the beginning of each semester. The treasurer must coordinate with the SHOC to host the RB Cares event. Even if the Treasurer is part of the ICU, the house may vote for another house member to be an ICU Rep.<sup>17</sup>,<sup>29</sup>
 11. To purchase house gift (see Section VII. “Gift Account”).<sup>18</sup>
@@ -190,3 +190,5 @@ The Summer House Steward is responsible for overseeing Late Night and buying sta
 * [40] Passed 09/11/2022
 * [41] Passed 09/11/2022
 * [42] Passed 09/11/2022
+* [43] Amended 08/27/2023
+* [44] Amended 08/27/2023
