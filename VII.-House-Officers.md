@@ -120,7 +120,7 @@ The word humanitarian in this context is used to emphasize that our environmenta
 
 This position has a dynamic role in how it interacts with the co-op, Cornell and Ithaca communities and looks both inwards and outwards. Both the description and goals are intentionally not deliverable-based in order to give the SHOC the ability to shape and improve the duties of the position using their own critical-thinking skills and experience, and the position was conceived as an effort to investigate and expand how Redbud can best minimize its impact and leverage its resources and money for environmental and humanitarian goals.
 
-The SHOC is a house member elected by the house at the beginning (first house meeting) of each semester to serve a term of one semester. They must be a returning house member. They are responsible for weekly communication with all officers at officer meetings, and biweekly communication of their ideas and actions at house meetings. This transparent and consistent communication is key to the position. Regularly consulting the house with ideas and research before, during, and after acting on them is a critical part of this communication; actively and consistently incorporating house member feedback is an expectation. 
+The SHOC is a house member elected by the house at the beginning (first house meeting) of each semester to serve a term of one semester<sup>46</sup>. They are responsible for weekly communication with all officers at officer meetings, and biweekly communication of their ideas and actions at house meetings. This transparent and consistent communication is key to the position. Regularly consulting the house with ideas and research before, during, and after acting on them is a critical part of this communication; actively and consistently incorporating house member feedback is an expectation. 
 
 Their responsibilities include, but are not limited to: 
 1.  Pursuing efforts to reduce resource consumption and waste production
@@ -193,3 +193,4 @@ The Summer House Steward is responsible for overseeing Late Night and buying sta
 * [43] Amended 08/27/2023
 * [44] Amended 08/27/2023
 * [45] Amended 2022
+* [46] Amended 02/11/2024, SHOC had to be a returning house member.
