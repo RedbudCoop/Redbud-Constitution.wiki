@@ -35,7 +35,7 @@ See the Bylaws of Von Cramm, Inc for a more complete description of these duties
 
 Note: The President is the individual ultimately responsible for the activities of the house as a whole. At times, the police demand that a person step forward to take responsibility for any loud gatherings (and risk arrest if the problem    isn’t solved).<sup>9</sup> This is the President's responsibility.
 
-The compensation for the office of President: no house job, no cooking, fall HIP, 1/4 off rent of a single room<sup>10</sup>. The President is elected for a semester.
+The compensation for the office of President: no house job, no cooking, fall HIP, 6.3% of rent for a single Cornell dorm room<sup>10 47</sup>. The President is elected for a semester.
 
 ## House Managers
 The role of House Managers (HMs) is to ensure that Von Cramm Hall is maintained as a clean, well-running facility. This includes, but is not limited to, responsibility for:
@@ -58,7 +58,7 @@ The role of House Managers (HMs) is to ensure that Von Cramm Hall is maintained 
 
 See the Bylaws of Von Cramm, Inc and the House Manager's’ Handbook by Matt Patrick for a more complete description of these duties.
 
-Note: HMs are not responsible for keeping track of contracts in any way. They are not responsible for the small appliances related to meal plan, including but not limited to, the coffee maker, toaster, and blender (this is a Steward responsibility). The compensation for the two House Managers is no house job, no cooking, no HIP, and 1/2 off rent of a single room<sup>13</sup>. House Managers are elected for a year.<sup>14</sup>
+Note: HMs are not responsible for keeping track of contracts in any way. They are not responsible for the small appliances related to meal plan, including but not limited to, the coffee maker, toaster, and blender (this is a Steward responsibility). The compensation for the two House Managers is no house job, no cooking, no HIP, and 11.8% of rent for a single Cornell dorm room<sup>13 47</sup>. House Managers are elected for a year.<sup>14</sup>
 
 ## Stewards
 The Stewards are responsible for filling house members' and meal planners'<sup>31</sup> stomachs. This includes, but is not limited to:
@@ -73,7 +73,7 @@ The Stewards are responsible for filling house members' and meal planners'<sup>3
 9. Kitchen Small Appliances: As they are directly related to food preparation, the Stewards are responsible for purchasing all small appliances for the kitchen, including but not limited to: the toaster oven, coffee makers, blender. More expensive items (such as a new fridge, new Beast, or kitchen shelving) should be dealt with by the Stewards, House Managers, and Treasurers together.
 10. Stewards are responsible for finding as many local sources of food as possible. This includes buying local meat and purchasing CSA shares from farms in the region. They are responsible for purchasing and collecting this food.
 
-See the Bylaws of Von Cramm, Inc for a more complete description of these duties. The compensation for the two stewards includes no house job, no cooking, no HIP, and 3/4 off rent for a single room<sup>15</sup>. Stewards are elected for a year.<sup>16</sup>
+See the Bylaws of Von Cramm, Inc for a more complete description of these duties. The compensation for the two stewards includes no house job, no cooking, no HIP, and 17.1% of rent for a single Cornell dorm room<sup>15 47</sup>. Stewards are elected for a year.<sup>16</sup>
 
 ## Treasurer
 Neither Redbud Cooperative, Inc. nor Von Cramm Hall can operate without sufficient funds. Making sure those funds are available and are used wisely is chiefly the responsibility of the Treasurer of Redbud. It is a responsibility not to be taken lightly. The duties of Treasurer of Redbud are primarily:
@@ -92,7 +92,7 @@ Neither Redbud Cooperative, Inc. nor Von Cramm Hall can operate without sufficie
 10. To purchase house gift (see Section VII. “Gift Account”).<sup>18</sup>
 See the Bylaws of Von Cramm, Inc and the Treasurer's Handbook by Jim Moss and Dave Burchfield for a more complete description of these duties.
 
-The compensation for the office of Treasurer includes no HIP, no cook group, and 1/5 off rent for a single room.<sup>34</sup> The treasurer must do a house chore.<sup>29</sup> The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>19</sup><sup>,</sup><sup>20</sup>,<sup>29</sup>
+The compensation for the office of Treasurer includes no HIP, no cook group, and 4.7% of rent for a single Cornell dorm room.<sup>34 47</sup> The treasurer must do a house chore.<sup>29</sup> The treasurer is elected for a year. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the Treasurer must cook. During semesters in which the treasurer cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>19</sup><sup>,</sup><sup>20</sup>,<sup>29</sup>
 
 ## Secretary
 The role of Secretary includes, but is not limited to, responsibility for:
@@ -108,7 +108,7 @@ See the Bylaws of Von Cramm, Inc for a more complete description of these duties
 
 Note: The Secretary should search out ways to record, consolidate and organize the written works of Redbud. This may include working with other officers to consolidate handbook materials, conglomerating stuff in the databases, or presenting information (newsletter or important meeting minutes) on our website. One area of overlap: The Secretary should work with the HM to ensure that a scrapbook is made (perhaps as a HIP) at least once a year.
 
-The compensation for the position of Secretary includes no cook group, no HIP, 1/5 off rent for a single room.<sup>35</sup> The secretary must do a chore.<sup>23</sup><sup>,</sup><sup>24</sup><sup>,</sup><sup>29</sup>
+The compensation for the position of Secretary includes no cook group, no HIP, 4.9% of rent for a single Cornell dorm room.<sup>35 47</sup> The secretary must do a chore.<sup>23</sup><sup>,</sup><sup>24</sup><sup>,</sup><sup>29</sup>
 
 The Secretary is elected for a year.<sup>25</sup><sup>,</sup><sup>26</sup>
 
@@ -138,7 +138,7 @@ Their responsibilities include, but are not limited to:
 7.  Coordinating with Fun Team to host at least one education event per semester, such as a speaker or documentary screening, open to the greater Cornell community. 
 8. Coordinating Redbud's efforts to maintain charitable actions and donations through RB Cares, an effort established in 2011. It is the SHOC's responsibility to ensure that some charitable effort is made each semester. This counts as one of the SHOC's 3-4 projects.<sup>17</sup>,<sup>29</sup>,<sup>45</sup>
 
-The compensation for the SHOC includes no HIP, no cook group, and 1/5 off rent for a single room, but must continue to do chores. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the SHOC is the first to be asked to cook. During semesters in which the SHOC cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>29</sup>
+The compensation for the SHOC includes no HIP, no cook group, and 2.3% of rent for a single Cornell dorm room<sup>47</sup>, but must continue to do chores. If conditions surrounding the meal plan (such as low enrollment of outside meal plan members) makes it necessary, the SHOC is the first to be asked to cook. During semesters in which the SHOC cooks, their compensation should be increased to 1/4 off of rent for a single room.<sup>29</sup>
 
 ## Summer House Manager
 The Summer House Manager performs at least some functions of all officers present during the regular academic semester. These may include collecting summer rent and the activity fee, overseeing chores, and signing in new house members<sup>31</sup>. The Summer HM(s) pays no rent for summer. The Summer HM(s) also do not do a chore nor late night if the house is at 60% capacity or more. At least 50% of the summer officer team must be available for the duration of the entirety of the Summer Housing period. It is expected that the entire summer officer team meets at the beginning of the semester to coordinate schedules and responsibilities and hold regular officer meetings. <sup>36,38</sup> 
@@ -157,12 +157,12 @@ The Summer House Steward is responsible for overseeing Late Night and buying sta
 * [7]  Passed 01/27/2019
 * [8]  Passed 05/2004
 * [9]  Passed 09/28/2014
-* [10] Passed 01/27/2019
+* [10] Passed 01/27/2019 changed again, see 47
 * [11] Passed 09/27/2015
 * [12] Passed 09/2014
-* [13] Passed 05/2004
+* [13] Passed 05/2004 changed again, see 47
 * [14] Passed 09/27/2015
-* [15] Passed 12/2013 (revised 09/2014)
+* [15] Passed 12/2013 (revised 09/2014) (revised again, see 47)
 * [16] Passed 09/27/2015
 * [17] Passed 12/2013
 * [18] Passed 03/2016
@@ -181,8 +181,8 @@ The Summer House Steward is responsible for overseeing Late Night and buying sta
 * [31] Passed 4/05/2021
 * [32] Passed 4/18/2021
 * [33] Passed 8/29/2021
-* [34] Passed 1/31/2022
-* [35] Passed 1/31/2022
+* [34] Passed 1/31/2022 changed again, see 47
+* [35] Passed 1/31/2022 changed again, see 47
 * [36] Passed 12/06/2021
 * [37] Passed 12/06/2021
 * [38] Passed 03/19/2022
@@ -194,3 +194,4 @@ The Summer House Steward is responsible for overseeing Late Night and buying sta
 * [44] Amended 08/27/2023
 * [45] Amended 2022
 * [46] Amended 02/11/2024, SHOC had to be a returning house member.
+* [47] Amended 03/03/2024
